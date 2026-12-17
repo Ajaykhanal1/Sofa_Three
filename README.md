@@ -34,15 +34,14 @@ sofa-three/
 
 ## 1. Database
 
-The store data lives in MySQL. The schema is committed as
-`backend/database/sofa_two.sql` (a `mysqldump` of the source database).
+The store data lives in MySQL. Current project dump: `backend/database/sofa_three_DB.sql`.
 
 ```bash
 # create the database
 mysql -h 127.0.0.1 -P 3309 -u root -e "CREATE DATABASE sofa_three_DB CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
 
 # load schema + data
-mysql -h 127.0.0.1 -P 3309 -u root sofa_three_DB < backend/database/sofa_two.sql
+mysql -h 127.0.0.1 -P 3309 -u root sofa_three_DB < backend/database/sofa_three_DB.sql
 ```
 
 You can also let the backend create it for you:
