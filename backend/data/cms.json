@@ -1,0 +1,1066 @@
+{
+    "homepageSections": {
+        "draft": [
+            {
+                "id": "home-categories",
+                "type": "categories",
+                "title": "Shop by category",
+                "config": {
+                    "items": [
+                        {
+                            "name": "Sofa",
+                            "slug": "sofa",
+                            "count": 19,
+                            "image": "/images/categories/category-sofa-0.webp"
+                        },
+                        {
+                            "name": "Bed",
+                            "slug": "bed",
+                            "count": 15,
+                            "image": "/images/categories/category-bed-0.webp"
+                        },
+                        {
+                            "name": "Wardrobe",
+                            "slug": "wardrobe",
+                            "count": 20,
+                            "image": "/images/categories/category-wardrobe-0.webp"
+                        },
+                        {
+                            "name": "Dining Table",
+                            "slug": "dining-table",
+                            "count": 8,
+                            "image": "/images/categories/category-dining-table-0.webp"
+                        },
+                        {
+                            "name": "TV Racks",
+                            "slug": "tv-racks",
+                            "count": 12,
+                            "image": "/images/categories/category-tv-racks-0.webp"
+                        }
+                    ]
+                },
+                "enabled": true,
+                "position": 3,
+                "subtitle": null,
+                "description": null
+            },
+            {
+                "id": "home-hero",
+                "type": "hero",
+                "title": "Handcrafted Sofas",
+                "config": {
+                    "slides": [
+                        {
+                            "align": "left",
+                            "image": "/images/home/hero-1.webp",
+                            "title": "Make room for living",
+                            "position": "center",
+                            "subtitle": "The art of comfort",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Beautifully made furniture for the way you live today.",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/hero-2.webp",
+                            "title": "Sofa Week",
+                            "position": "center",
+                            "subtitle": "30% off",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Up to 30% off sofa sets",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/hero-3.webp",
+                            "title": "Royal Collection",
+                            "position": "center",
+                            "subtitle": "20% off",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Handcrafted teak furniture",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/bed-banner.webp",
+                            "title": "Bedroom Refresh",
+                            "position": "center",
+                            "subtitle": "25% off",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Beds & mattresses",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/dining-banner.webp",
+                            "title": "Dining & Storage",
+                            "position": "center",
+                            "subtitle": "Limited time",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Sets from Rs. 45,000",
+                            "mobileImage": null
+                        }
+                    ],
+                    "autoplay": true,
+                    "interval": 6000,
+                    "transition": "fade"
+                },
+                "enabled": true,
+                "position": 1,
+                "subtitle": "Sofa One Kathmandu",
+                "description": "Premium sofas, beds and wardrobes."
+            },
+            {
+                "id": "home-services",
+                "type": "services",
+                "title": "Why choose us",
+                "config": {
+                    "items": [
+                        {
+                            "icon": "package",
+                            "title": "Delivery Guarantee",
+                            "description": "Scheduled delivery across Nepal"
+                        },
+                        {
+                            "icon": "truck",
+                            "title": "Free Delivery",
+                            "description": "Within Kathmandu Valley"
+                        },
+                        {
+                            "icon": "rotate",
+                            "title": "Custom Furniture",
+                            "description": "Made to your size and fabric"
+                        },
+                        {
+                            "icon": "credit-card",
+                            "title": "Cash on Delivery",
+                            "description": "Pay when your furniture arrives"
+                        },
+                        {
+                            "icon": "shield",
+                            "title": "15-Year Warranty",
+                            "description": "On sofa frames and foam"
+                        }
+                    ]
+                },
+                "enabled": true,
+                "position": 6,
+                "subtitle": null,
+                "description": null
+            },
+            {
+                "id": "home-flash-sale",
+                "type": "deals",
+                "title": "Flash Sale",
+                "config": {
+                    "endsAt": null,
+                    "flashSale": true,
+                    "showCountdown": true
+                },
+                "enabled": true,
+                "position": 2,
+                "subtitle": "Limited time offers",
+                "description": "Save on handcrafted favourites while stock lasts."
+            },
+            {
+                "id": "home-category-sofa",
+                "type": "category",
+                "title": "Sofa",
+                "config": {
+                    "mode": "auto",
+                    "limit": 10,
+                    "category": "Sofa"
+                },
+                "enabled": true,
+                "position": 7,
+                "subtitle": null,
+                "description": "Comfort-first sofas built for everyday living."
+            },
+            {
+                "id": "home-category-bed",
+                "type": "category",
+                "title": "Bed",
+                "config": {
+                    "mode": "auto",
+                    "limit": 10,
+                    "category": "Bed"
+                },
+                "enabled": true,
+                "position": 8,
+                "subtitle": null,
+                "description": "Restful beds crafted from solid wood for every bedroom."
+            },
+            {
+                "id": "home-category-wardrobe",
+                "type": "category",
+                "title": "Wardrobe",
+                "config": {
+                    "mode": "auto",
+                    "limit": 10,
+                    "category": "Wardrobe"
+                },
+                "enabled": true,
+                "position": 9,
+                "subtitle": null,
+                "description": "Smart storage wardrobes that keep every room organised."
+            },
+            {
+                "id": "home-featured",
+                "type": "featured",
+                "title": "Featured Products",
+                "config": {
+                    "mode": "manual",
+                    "limit": 12,
+                    "productIds": [
+                        "luxury-u-shaped-sofa",
+                        "luxury-l-shape-sofa-set",
+                        "221-design-putali-5-seater-sofa-set",
+                        "local-corner-sofa-set",
+                        "l-sofa-creamy-design",
+                        "premium-royal-bed",
+                        "4pcs-premium-sisau-wooden-daraz"
+                    ]
+                },
+                "enabled": true,
+                "position": 4,
+                "subtitle": "Editor picks",
+                "description": "A curated selection from our collection."
+            },
+            {
+                "id": "home-testimonials",
+                "type": "testimonials",
+                "title": "Customer Testimonials",
+                "config": {
+                    "items": [],
+                    "limit": 6,
+                    "source": "reviews"
+                },
+                "enabled": false,
+                "position": 10,
+                "subtitle": "Real reviews from real customers",
+                "description": "Approved reviews submitted by customers."
+            },
+            {
+                "id": "home-collections",
+                "type": "collections",
+                "title": "Shop by collection",
+                "config": {
+                    "limit": 3
+                },
+                "enabled": true,
+                "position": 5,
+                "subtitle": null,
+                "description": "Curated collections for every room and style."
+            }
+        ],
+        "published": [
+            {
+                "id": "home-categories",
+                "type": "categories",
+                "title": "Shop by category",
+                "config": {
+                    "items": [
+                        {
+                            "name": "Sofa",
+                            "slug": "sofa",
+                            "count": 19,
+                            "image": "/images/categories/category-sofa-0.webp"
+                        },
+                        {
+                            "name": "Bed",
+                            "slug": "bed",
+                            "count": 15,
+                            "image": "/images/categories/category-bed-0.webp"
+                        },
+                        {
+                            "name": "Wardrobe",
+                            "slug": "wardrobe",
+                            "count": 20,
+                            "image": "/images/categories/category-wardrobe-0.webp"
+                        },
+                        {
+                            "name": "Dining Table",
+                            "slug": "dining-table",
+                            "count": 8,
+                            "image": "/images/categories/category-dining-table-0.webp"
+                        },
+                        {
+                            "name": "TV Racks",
+                            "slug": "tv-racks",
+                            "count": 12,
+                            "image": "/images/categories/category-tv-racks-0.webp"
+                        }
+                    ]
+                },
+                "enabled": true,
+                "position": 3,
+                "subtitle": null,
+                "description": null
+            },
+            {
+                "id": "home-hero",
+                "type": "hero",
+                "title": "Handcrafted Sofas",
+                "config": {
+                    "slides": [
+                        {
+                            "align": "left",
+                            "image": "/images/home/hero-1.webp",
+                            "title": "Make room for living",
+                            "position": "center",
+                            "subtitle": "The art of comfort",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Beautifully made furniture for the way you live today.",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/hero-2.webp",
+                            "title": "Sofa Week",
+                            "position": "center",
+                            "subtitle": "30% off",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Up to 30% off sofa sets",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/hero-3.webp",
+                            "title": "Royal Collection",
+                            "position": "center",
+                            "subtitle": "20% off",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Handcrafted teak furniture",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/bed-banner.webp",
+                            "title": "Bedroom Refresh",
+                            "position": "center",
+                            "subtitle": "25% off",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Beds & mattresses",
+                            "mobileImage": null
+                        },
+                        {
+                            "align": "left",
+                            "image": "/images/home/dining-banner.webp",
+                            "title": "Dining & Storage",
+                            "position": "center",
+                            "subtitle": "Limited time",
+                            "buttonLink": "/shop",
+                            "buttonText": "Shop now",
+                            "description": "Sets from Rs. 45,000",
+                            "mobileImage": null
+                        }
+                    ],
+                    "autoplay": true,
+                    "interval": 6000,
+                    "transition": "fade"
+                },
+                "enabled": true,
+                "position": 1,
+                "subtitle": "Sofa One Kathmandu",
+                "description": "Premium sofas, beds and wardrobes."
+            },
+            {
+                "id": "home-services",
+                "type": "services",
+                "title": "Why choose us",
+                "config": {
+                    "items": [
+                        {
+                            "icon": "package",
+                            "title": "Delivery Guarantee",
+                            "description": "Scheduled delivery across Nepal"
+                        },
+                        {
+                            "icon": "truck",
+                            "title": "Free Delivery",
+                            "description": "Within Kathmandu Valley"
+                        },
+                        {
+                            "icon": "rotate",
+                            "title": "Custom Furniture",
+                            "description": "Made to your size and fabric"
+                        },
+                        {
+                            "icon": "credit-card",
+                            "title": "Cash on Delivery",
+                            "description": "Pay when your furniture arrives"
+                        },
+                        {
+                            "icon": "shield",
+                            "title": "15-Year Warranty",
+                            "description": "On sofa frames and foam"
+                        }
+                    ]
+                },
+                "enabled": true,
+                "position": 6,
+                "subtitle": null,
+                "description": null
+            },
+            {
+                "id": "home-flash-sale",
+                "type": "deals",
+                "title": "Flash Sale",
+                "config": {
+                    "endsAt": null,
+                    "flashSale": true,
+                    "showCountdown": true
+                },
+                "enabled": true,
+                "position": 2,
+                "subtitle": "Limited time offers",
+                "description": "Save on handcrafted favourites while stock lasts."
+            },
+            {
+                "id": "home-category-sofa",
+                "type": "category",
+                "title": "Sofa",
+                "config": {
+                    "mode": "auto",
+                    "limit": 10,
+                    "category": "Sofa"
+                },
+                "enabled": true,
+                "position": 7,
+                "subtitle": null,
+                "description": "Comfort-first sofas built for everyday living."
+            },
+            {
+                "id": "home-category-bed",
+                "type": "category",
+                "title": "Bed",
+                "config": {
+                    "mode": "auto",
+                    "limit": 10,
+                    "category": "Bed"
+                },
+                "enabled": true,
+                "position": 8,
+                "subtitle": null,
+                "description": "Restful beds crafted from solid wood for every bedroom."
+            },
+            {
+                "id": "home-category-wardrobe",
+                "type": "category",
+                "title": "Wardrobe",
+                "config": {
+                    "mode": "auto",
+                    "limit": 10,
+                    "category": "Wardrobe"
+                },
+                "enabled": true,
+                "position": 9,
+                "subtitle": null,
+                "description": "Smart storage wardrobes that keep every room organised."
+            },
+            {
+                "id": "home-featured",
+                "type": "featured",
+                "title": "Featured Products",
+                "config": {
+                    "mode": "manual",
+                    "limit": 12,
+                    "productIds": [
+                        "luxury-u-shaped-sofa",
+                        "luxury-l-shape-sofa-set",
+                        "221-design-putali-5-seater-sofa-set",
+                        "local-corner-sofa-set",
+                        "l-sofa-creamy-design",
+                        "premium-royal-bed",
+                        "4pcs-premium-sisau-wooden-daraz"
+                    ]
+                },
+                "enabled": true,
+                "position": 4,
+                "subtitle": "Editor picks",
+                "description": "A curated selection from our collection."
+            },
+            {
+                "id": "home-testimonials",
+                "type": "testimonials",
+                "title": "Customer Testimonials",
+                "config": {
+                    "items": [],
+                    "limit": 6,
+                    "source": "reviews"
+                },
+                "enabled": false,
+                "position": 10,
+                "subtitle": "Real reviews from real customers",
+                "description": "Approved reviews submitted by customers."
+            },
+            {
+                "id": "home-collections",
+                "type": "collections",
+                "title": "Shop by collection",
+                "config": {
+                    "limit": 3
+                },
+                "enabled": true,
+                "position": 5,
+                "subtitle": null,
+                "description": "Curated collections for every room and style."
+            }
+        ],
+        "publishedAt": "2026-12-15 18:16:43",
+        "updatedAt": "2026-12-15 18:16:43"
+    },
+    "navigation": {
+        "draft": {
+            "logo": "Sofa Two",
+            "main": [
+                {
+                    "href": "/shop?category=Sofa",
+                    "items": [
+                        {
+                            "href": "/shop?collection=sofa-sets",
+                            "label": "Sofa Sets"
+                        },
+                        {
+                            "href": "/shop?collection=l-shape-sofas",
+                            "label": "L Shape Sofas"
+                        },
+                        {
+                            "href": "/shop?collection=corner-sofas",
+                            "label": "Corner Sofas"
+                        }
+                    ],
+                    "label": "Sofas"
+                },
+                {
+                    "href": "/shop?category=Bed",
+                    "items": [
+                        {
+                            "href": "/shop?collection=beds",
+                            "label": "Beds"
+                        },
+                        {
+                            "href": "/shop?category=Bed",
+                            "label": "Bedroom Storage"
+                        }
+                    ],
+                    "label": "Beds"
+                },
+                {
+                    "href": "/shop?category=Wardrobe",
+                    "label": "Wardrobes"
+                },
+                {
+                    "href": "/about",
+                    "label": "About Us"
+                },
+                {
+                    "href": "/blog",
+                    "label": "Blog"
+                },
+                {
+                    "href": "/contact",
+                    "label": "Contact"
+                }
+            ],
+            "sticky": false,
+            "utility": [
+                {
+                    "href": "/orders",
+                    "label": "Track Order"
+                },
+                {
+                    "href": "/faqs",
+                    "label": "FAQs"
+                },
+                {
+                    "href": "/store-locator",
+                    "label": "Store Locator"
+                },
+                {
+                    "href": "/help",
+                    "label": "Help & Support"
+                }
+            ],
+            "showCart": true,
+            "promoStrip": {
+                "link": "/shop?collection=sale-offers",
+                "text": "Sofa Week: handcrafted sets — up to 30% off",
+                "enabled": true,
+                "linkText": "Shop Now",
+                "countdownHours": 60
+            },
+            "showSearch": true,
+            "showAccount": true,
+            "showWishlist": true,
+            "announcements": [
+                {
+                    "href": "/shop?collection=sale-offers",
+                    "icon": "gift",
+                    "label": "Monthly Deals & Discounts"
+                },
+                {
+                    "href": "/faqs#delivery",
+                    "icon": "truck",
+                    "label": "Free delivery on furniture orders"
+                },
+                {
+                    "href": "/shop",
+                    "icon": "package",
+                    "label": "Sofas, beds, wardrobes & more"
+                },
+                {
+                    "href": "/faqs#warranty",
+                    "icon": "badge-check",
+                    "label": "15-year warranty on sofa frames"
+                }
+            ]
+        },
+        "published": {
+            "logo": "Sofa Two",
+            "main": [
+                {
+                    "href": "/shop?category=Sofa",
+                    "items": [
+                        {
+                            "href": "/shop?collection=sofa-sets",
+                            "label": "Sofa Sets"
+                        },
+                        {
+                            "href": "/shop?collection=l-shape-sofas",
+                            "label": "L Shape Sofas"
+                        },
+                        {
+                            "href": "/shop?collection=corner-sofas",
+                            "label": "Corner Sofas"
+                        }
+                    ],
+                    "label": "Sofas"
+                },
+                {
+                    "href": "/shop?category=Bed",
+                    "items": [
+                        {
+                            "href": "/shop?collection=beds",
+                            "label": "Beds"
+                        },
+                        {
+                            "href": "/shop?category=Bed",
+                            "label": "Bedroom Storage"
+                        }
+                    ],
+                    "label": "Beds"
+                },
+                {
+                    "href": "/shop?category=Wardrobe",
+                    "label": "Wardrobes"
+                },
+                {
+                    "href": "/about",
+                    "label": "About Us"
+                },
+                {
+                    "href": "/blog",
+                    "label": "Blog"
+                },
+                {
+                    "href": "/contact",
+                    "label": "Contact"
+                }
+            ],
+            "sticky": false,
+            "utility": [
+                {
+                    "href": "/orders",
+                    "label": "Track Order"
+                },
+                {
+                    "href": "/faqs",
+                    "label": "FAQs"
+                },
+                {
+                    "href": "/store-locator",
+                    "label": "Store Locator"
+                },
+                {
+                    "href": "/help",
+                    "label": "Help & Support"
+                }
+            ],
+            "showCart": true,
+            "promoStrip": {
+                "link": "/shop?collection=sale-offers",
+                "text": "Sofa Week: handcrafted sets — up to 30% off",
+                "enabled": true,
+                "linkText": "Shop Now",
+                "countdownHours": 60
+            },
+            "showSearch": true,
+            "showAccount": true,
+            "showWishlist": true,
+            "announcements": [
+                {
+                    "href": "/shop?collection=sale-offers",
+                    "icon": "gift",
+                    "label": "Monthly Deals & Discounts"
+                },
+                {
+                    "href": "/faqs#delivery",
+                    "icon": "truck",
+                    "label": "Free delivery on furniture orders"
+                },
+                {
+                    "href": "/shop",
+                    "icon": "package",
+                    "label": "Sofas, beds, wardrobes & more"
+                },
+                {
+                    "href": "/faqs#warranty",
+                    "icon": "badge-check",
+                    "label": "15-year warranty on sofa frames"
+                }
+            ]
+        },
+        "publishedAt": "2026-12-15 17:46:48",
+        "updatedAt": "2026-12-15 17:46:48"
+    },
+    "footer": {
+        "draft": {
+            "social": [
+                {
+                    "href": "",
+                    "label": "Facebook"
+                },
+                {
+                    "href": "",
+                    "label": "Instagram"
+                },
+                {
+                    "href": "",
+                    "label": "TikTok"
+                }
+            ],
+            "columns": [
+                {
+                    "links": [
+                        {
+                            "href": "/shop?collection=sofa-sets",
+                            "label": "Sofa Sets"
+                        },
+                        {
+                            "href": "/shop?category=Bed",
+                            "label": "Beds"
+                        },
+                        {
+                            "href": "/shop?category=Wardrobe",
+                            "label": "Wardrobes"
+                        },
+                        {
+                            "href": "/shop?category=Dining%20Table",
+                            "label": "Dining Sets"
+                        }
+                    ],
+                    "title": "Shop"
+                },
+                {
+                    "links": [
+                        {
+                            "href": "/orders",
+                            "label": "Track Order"
+                        },
+                        {
+                            "href": "/faqs#delivery",
+                            "label": "Delivery"
+                        },
+                        {
+                            "href": "/faqs#warranty",
+                            "label": "Warranty"
+                        },
+                        {
+                            "href": "/faqs",
+                            "label": "FAQs"
+                        }
+                    ],
+                    "title": "Support"
+                },
+                {
+                    "links": [
+                        {
+                            "href": "/about",
+                            "label": "About Us"
+                        },
+                        {
+                            "href": "/store-locator",
+                            "label": "Showroom"
+                        },
+                        {
+                            "href": "/contact?subject=Careers",
+                            "label": "Careers"
+                        },
+                        {
+                            "href": "/blog",
+                            "label": "Blog"
+                        },
+                        {
+                            "href": "/contact",
+                            "label": "Contact"
+                        }
+                    ],
+                    "title": "Company"
+                }
+            ],
+            "contact": {
+                "email": "info@sofatwokathmandu.com",
+                "phone": "+977 9851152589",
+                "address": "Kathmandu, Nepal"
+            },
+            "payments": [
+                "Cash on Delivery",
+                "Bank Transfer",
+                "eSewa",
+                "Khalti"
+            ],
+            "copyright": "© 2026 Sofa Two Kathmandu. All rights reserved.",
+            "newsletter": {
+                "title": "Get offers in your inbox",
+                "enabled": true,
+                "description": "New arrivals and seasonal offers, no spam."
+            },
+            "description": "Handcrafted furniture for every room. Get new arrivals and offers in your inbox."
+        },
+        "published": {
+            "social": [
+                {
+                    "href": "",
+                    "label": "Facebook"
+                },
+                {
+                    "href": "",
+                    "label": "Instagram"
+                },
+                {
+                    "href": "",
+                    "label": "TikTok"
+                }
+            ],
+            "columns": [
+                {
+                    "links": [
+                        {
+                            "href": "/shop?collection=sofa-sets",
+                            "label": "Sofa Sets"
+                        },
+                        {
+                            "href": "/shop?category=Bed",
+                            "label": "Beds"
+                        },
+                        {
+                            "href": "/shop?category=Wardrobe",
+                            "label": "Wardrobes"
+                        },
+                        {
+                            "href": "/shop?category=Dining%20Table",
+                            "label": "Dining Sets"
+                        }
+                    ],
+                    "title": "Shop"
+                },
+                {
+                    "links": [
+                        {
+                            "href": "/orders",
+                            "label": "Track Order"
+                        },
+                        {
+                            "href": "/faqs#delivery",
+                            "label": "Delivery"
+                        },
+                        {
+                            "href": "/faqs#warranty",
+                            "label": "Warranty"
+                        },
+                        {
+                            "href": "/faqs",
+                            "label": "FAQs"
+                        }
+                    ],
+                    "title": "Support"
+                },
+                {
+                    "links": [
+                        {
+                            "href": "/about",
+                            "label": "About Us"
+                        },
+                        {
+                            "href": "/store-locator",
+                            "label": "Showroom"
+                        },
+                        {
+                            "href": "/contact?subject=Careers",
+                            "label": "Careers"
+                        },
+                        {
+                            "href": "/blog",
+                            "label": "Blog"
+                        },
+                        {
+                            "href": "/contact",
+                            "label": "Contact"
+                        }
+                    ],
+                    "title": "Company"
+                }
+            ],
+            "contact": {
+                "email": "info@sofatwokathmandu.com",
+                "phone": "+977 9851152589",
+                "address": "Kathmandu, Nepal"
+            },
+            "payments": [
+                "Cash on Delivery",
+                "Bank Transfer",
+                "eSewa",
+                "Khalti"
+            ],
+            "copyright": "© 2026 Sofa Two Kathmandu. All rights reserved.",
+            "newsletter": {
+                "title": "Get offers in your inbox",
+                "enabled": true,
+                "description": "New arrivals and seasonal offers, no spam."
+            },
+            "description": "Handcrafted furniture for every room. Get new arrivals and offers in your inbox."
+        },
+        "publishedAt": null,
+        "updatedAt": "2026-12-13 10:30:10"
+    },
+    "theme": {
+        "draft": {
+            "sale": "oklch(0.56 0.22 27)",
+            "brand": "oklch(0.33 0.14 268)",
+            "muted": "oklch(0.968 0.007 247.896)",
+            "border": "oklch(0.929 0.013 255.508)",
+            "radius": "0.5rem",
+            "fontBody": "\"Inter\", ui-sans-serif, system-ui, sans-serif",
+            "container": "1280",
+            "background": "oklch(1 0 0)",
+            "foreground": "oklch(0.129 0.042 264.695)",
+            "fontHeading": "\"Poppins\", \"Inter\", sans-serif",
+            "productColumns": "6",
+            "saleForeground": "oklch(0.99 0 0)",
+            "brandForeground": "oklch(0.99 0 0)"
+        },
+        "published": {
+            "sale": "oklch(0.56 0.22 27)",
+            "brand": "oklch(0.33 0.14 268)",
+            "muted": "oklch(0.968 0.007 247.896)",
+            "border": "oklch(0.929 0.013 255.508)",
+            "radius": "0.5rem",
+            "fontBody": "\"Inter\", ui-sans-serif, system-ui, sans-serif",
+            "container": "1280",
+            "background": "oklch(1 0 0)",
+            "foreground": "oklch(0.129 0.042 264.695)",
+            "fontHeading": "\"Poppins\", \"Inter\", sans-serif",
+            "productColumns": "6",
+            "saleForeground": "oklch(0.99 0 0)",
+            "brandForeground": "oklch(0.99 0 0)"
+        },
+        "publishedAt": null,
+        "updatedAt": "2026-12-13 10:30:10"
+    },
+    "banners": {
+        "draft": [],
+        "published": [],
+        "publishedAt": "2026-12-15 17:49:21",
+        "updatedAt": "2026-12-15 17:49:21"
+    },
+    "campaigns": {
+        "draft": [],
+        "published": [],
+        "publishedAt": null,
+        "updatedAt": "2026-12-13 10:30:10"
+    },
+    "badges": {
+        "draft": [
+            {
+                "id": "badge-best-seller",
+                "tone": "brand",
+                "label": "Best Seller",
+                "enabled": true
+            },
+            {
+                "id": "badge-hot-deal",
+                "tone": "sale",
+                "label": "Hot Deal",
+                "enabled": true
+            },
+            {
+                "id": "badge-new-arrival",
+                "tone": "sky",
+                "label": "New Arrival",
+                "enabled": true
+            },
+            {
+                "id": "badge-trending",
+                "tone": "brand",
+                "label": "Trending",
+                "enabled": true
+            },
+            {
+                "id": "badge-limited-stock",
+                "tone": "sale",
+                "label": "Limited Stock",
+                "enabled": true
+            }
+        ],
+        "published": [
+            {
+                "id": "badge-best-seller",
+                "tone": "brand",
+                "label": "Best Seller",
+                "enabled": true
+            },
+            {
+                "id": "badge-hot-deal",
+                "tone": "sale",
+                "label": "Hot Deal",
+                "enabled": true
+            },
+            {
+                "id": "badge-new-arrival",
+                "tone": "sky",
+                "label": "New Arrival",
+                "enabled": true
+            },
+            {
+                "id": "badge-trending",
+                "tone": "brand",
+                "label": "Trending",
+                "enabled": true
+            },
+            {
+                "id": "badge-limited-stock",
+                "tone": "sale",
+                "label": "Limited Stock",
+                "enabled": true
+            }
+        ],
+        "publishedAt": null,
+        "updatedAt": "2026-12-13 10:30:10"
+    },
+    "pageContent": {
+        "draft": [],
+        "published": [],
+        "publishedAt": null,
+        "updatedAt": "2026-12-13 10:30:10"
+    }
+}

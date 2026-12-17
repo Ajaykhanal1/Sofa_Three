@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * The storefront layout system.
+ *
+ * Every page, section and grid reads its measurements from these values, so
+ * the whole site shares one content boundary and one vertical rhythm.
+ * The steps match the breakpoints the design already used: 16px gutters on
+ * phones, 24px from 640px, 32px from 1024px, and a 1400px content maximum.
+ */
+:root {
+  /* The single content boundary: every section aligns to these edges. */
+  --container-max: 1400px;
+  --page-gutter: 16px;
+
+  /* The reading measure every long-form page (article, FAQ, help, policy)
+     uses, so they all start on the same line. */
+  --measure: 860px;
+
+  /* One vertical rhythm: sections are padded by this, so the visible gap
+     between two sections is always twice it (64px mobile / 96px desktop). */
+  --section-space: 32px;
+
+  /* The gap inside card and product grids. */
+  --grid-gap: 12px;
+
+  /* The smallest comfortable touch target. Interactive controls that would
+     otherwise be smaller than a fingertip use this. */
+  --tap: 44px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --page-gutter: 24px;
+    --section-space: 48px;
+    --grid-gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --page-gutter: 32px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-sand-50 text-ink antialiased;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  @apply bg-brand-500/25;
+}
+
+/* A long product name or a CMS title must never push the page sideways. */
+h1,
+h2,
+h3,
+h4 {
+  overflow-wrap: break-word;
+}
+
+/* Keyboard focus is always visible — never remove it. */
+:focus-visible {
+  @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-white;
+}
+
+@layer components {
+  /* The one content container. Nothing else may set its own width. */
+  .container-page {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--page-gutter);
+  }
+
+  /* The one section rhythm. Applied to every major block on every route. */
+  .section {
+    padding-block: var(--section-space);
+  }
+
+  /* The one card / product grid gap. */
+  .gap-grid {
+    gap: var(--grid-gap);
+  }
+
+  /* The reading column used by every long-form page. */
+  .reading-column {
+    max-width: var(--measure);
+    margin-inline: auto;
+  }
+
+  .section-title {
+    @apply font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-500 text-ink px-5 py-2.5 hover:bg-brand-400 active:scale-[.98];
+  }
+
+  .btn-dark {
+    @apply btn bg-ink text-white px-5 py-2.5 hover:bg-ink-700 active:scale-[.98];
+  }
+
+  .btn-ghost {
+    @apply btn border border-ink/15 bg-white text-ink px-5 py-2.5 hover:border-ink hover:bg-ink hover:text-white active:scale-[.98];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  .field {
+    @apply h-11 w-full rounded-xl border border-ink/15 bg-white px-4 text-sm text-ink placeholder:text-ink/40 transition focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20;
+  }
+
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink/50;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Swiper tweaks used by the hero + product rails */
+.swiper-button-next,
+.swiper-button-prev {
+  @apply h-9 w-9 rounded-full bg-white/90 text-ink shadow-md transition hover:bg-white;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 14px !important;
+  font-weight: 700;
+}
+
+.swiper-pagination-bullet {
+  @apply bg-white/60 opacity-100;
+  width: 8px !important;
+  height: 8px !important;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-brand-500;
+  width: 22px !important;
+  border-radius: 999px !important;
+}

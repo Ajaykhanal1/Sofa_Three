@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+vendor
+
+# Builds
+.next
+.next-build
+out
+build
+dist
+
+# Environment
+.env
+.env*.local
+!.env.example
+
+# Laravel runtime
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+backend/database/*.sqlite
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.pem
+npm-debug.log*
+yarn-error.log*
+.vercel
+.idea
+.vscode
+
+# local artifacts
+frontend/dev-server*.log
+frontend/screenshots/
+backend/exports/
+
+*.tsbuildinfo
+

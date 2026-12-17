@@ -1,0 +1,143 @@
+/*
+ * Admin panel design tokens, ported from Sofa One's Tailwind v4 `@theme`.
+ * They live on `body` (not `:root`) so the storefront stylesheet's own tokens
+ * stay untouched, and so Radix portals rendered into <body> inherit them.
+ */
+body:has([data-admin-shell]) {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background: #fff;
+  color: #020618;
+  --ui-border-color: var(--border);
+  --ui-radius: 0.5rem;
+  --ui-radius-sm: 0.25rem;
+  --ui-radius-md: 0.375rem;
+  --ui-radius-lg: 0.5rem;
+  --ui-radius-xl: 0.75rem;
+  --ui-radius-2xl: 1rem;
+  --ui-radius-3xl: 1.5rem;
+  --ui-radius-4xl: 2rem;
+  --ui-font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --ui-font-display: 'Poppins', 'Inter', sans-serif;
+  --ui-background: 255 255 255;
+  --ui-foreground: 2 6 24;
+  --ui-card: 255 255 255;
+  --ui-card-foreground: 2 6 24;
+  --ui-popover: 255 255 255;
+  --ui-popover-foreground: 2 6 24;
+  --ui-primary: 15 23 43;
+  --ui-primary-foreground: 248 250 252;
+  --ui-secondary: 241 245 249;
+  --ui-secondary-foreground: 15 23 43;
+  --ui-muted: 241 245 249;
+  --ui-muted-foreground: 98 116 142;
+  --ui-accent: 241 245 249;
+  --ui-accent-foreground: 15 23 43;
+  --ui-destructive: 231 0 11;
+  --ui-destructive-foreground: 248 250 252;
+  --ui-border: 226 232 240;
+  --ui-input: 226 232 240;
+  --ui-ring: 144 161 185;
+  --ui-brand: 24 42 124;
+  --ui-brand-foreground: 252 252 252;
+  --ui-sale: 216 21 30;
+  --ui-sale-foreground: 252 252 252;
+  --ui-sky: 226 242 253;
+  --ui-lavender: 218 214 251;
+  --ui-tile: 226 226 226;
+  --ui-success: 46 158 82;
+  --ui-hero-dark: 24 15 9;
+  --radius: 0.5rem;
+  --brand: #182a7c;
+  --brand-foreground: #fcfcfc;
+  --sale: #d8151e;
+  --sale-foreground: #fcfcfc;
+  --sky: #e2f2fd;
+  --lavender: #dad6fb;
+  --tile: #e2e2e2;
+  --success: #2e9e52;
+  --hero-dark: #180f09;
+  --background: #ffffff;
+  --foreground: #020618;
+  --card: #ffffff;
+  --card-foreground: #020618;
+  --popover: #ffffff;
+  --popover-foreground: #020618;
+  --primary: #0f172b;
+  --primary-foreground: #f8fafc;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0f172b;
+  --muted: #f1f5f9;
+  --muted-foreground: #62748e;
+  --accent: #f1f5f9;
+  --accent-foreground: #0f172b;
+  --destructive: #e7000b;
+  --destructive-foreground: #f8fafc;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #90a1b9;
+  --chart-1: #f54900;
+  --chart-2: #009689;
+  --chart-3: #104e64;
+  --chart-4: #ffb900;
+  --chart-5: #fe9a00;
+  --sidebar: #f8fafc;
+  --sidebar-foreground: #020618;
+  --sidebar-primary: #0f172b;
+  --sidebar-primary-foreground: #f8fafc;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #0f172b;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #90a1b9;
+  --gradient-topbar: linear-gradient(90deg, #3a7f9c, #182a7c);
+}
+
+/* Sofa One exposes these through Tailwind v4 `@utility`; Tailwind v3 needs them by hand. */
+.bg-topbar {
+  background-image: var(--gradient-topbar);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.admin-sidebar-scrollbar {
+  scrollbar-color: rgb(252 252 252 / 0.3) var(--brand);
+  scrollbar-width: thin;
+}
+
+.admin-sidebar-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.admin-sidebar-scrollbar::-webkit-scrollbar-track {
+  background: var(--brand);
+}
+
+.admin-sidebar-scrollbar::-webkit-scrollbar-thumb {
+  border: 2px solid var(--brand);
+  border-radius: 9999px;
+  background: rgb(252 252 252 / 0.3);
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

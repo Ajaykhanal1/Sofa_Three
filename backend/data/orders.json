@@ -1,0 +1,3271 @@
+[
+    {
+        "lines": [
+            {
+                "id": "luxury-l-shape-sofa-set",
+                "qty": 1,
+                "image": "/images/products/luxury-l-shape-sofa-set-0.webp",
+                "price": 80000,
+                "title": "Luxury L Shape Sofa Set"
+            }
+        ],
+        "total": 40000,
+        "number": "SO-MXPN9NVC",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "User",
+            "email": "user@gmail.com",
+            "phone": "1211112121",
+            "address": "kot",
+            "payment": "Bank Transfer - Demo Account"
+        },
+        "discount": 40000,
+        "subtotal": 80000,
+        "createdAt": "2026-12-16T04:42:43.608Z",
+        "promoCode": "SOFA1"
+    },
+    {
+        "lines": [],
+        "total": 46440,
+        "number": "ORD-69E8A086E215E",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 43000,
+        "createdAt": "2026-04-22T10:18:46+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 5400,
+        "number": "ORD-69E8A0DC90153",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 5000,
+        "createdAt": "2026-04-22T10:20:12+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 5400,
+        "number": "ORD-69E8B26DB9A90",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 5000,
+        "createdAt": "2026-04-22T11:35:09+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 59897.22,
+        "number": "ORD-69ECDCD045126",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Sita Devi",
+            "email": "sita.devi@email.com",
+            "phone": "+977410101566",
+            "address": "714 Main Street",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 52894,
+        "createdAt": "2026-02-21T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "DELLa 9.5 Kg Semi Automatic Washing Machine - DL-SAWM95",
+                "qty": 12,
+                "image": "",
+                "price": 25165,
+                "title": "DELLa 9.5 Kg Semi Automatic Washing Machine - DL-SAWM95"
+            },
+            {
+                "id": "Whirlpool 7 KG 5 Star, Supersoak Technology Semi Automatic Top Load Washing Machine (ACE 7.0 SUPREME PRO (CORAL RED))",
+                "qty": 6,
+                "image": "",
+                "price": 26700,
+                "title": "Whirlpool 7 KG 5 Star, Supersoak Technology Semi Automatic Top Load Washing Machine (ACE 7.0 SUPREME PRO (CORAL RED))"
+            },
+            {
+                "id": "Videocon 8 Kg Semi Automatic Washing Machine with Glass Door (VWM-8.0GW)",
+                "qty": 4,
+                "image": "",
+                "price": 27400,
+                "title": "Videocon 8 Kg Semi Automatic Washing Machine with Glass Door (VWM-8.0GW)"
+            },
+            {
+                "id": "Whirlpool 190L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S WINE SERENA-Z)",
+                "qty": 6,
+                "image": "",
+                "price": 35510,
+                "title": "Whirlpool 190L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S WINE SERENA-Z)"
+            },
+            {
+                "id": "Whirlpool Protton NXT 285L 2 Star Frost Free Three-Door Refrigerator",
+                "qty": 3,
+                "image": "",
+                "price": 67400,
+                "title": "Whirlpool Protton NXT 285L 2 Star Frost Free Three-Door Refrigerator"
+            },
+            {
+                "id": "Samsonix  1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin_AUS-12000BTU INV",
+                "qty": 17,
+                "image": "",
+                "price": 70000,
+                "title": "Samsonix  1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin_AUS-12000BTU INV"
+            },
+            {
+                "id": "Samsonix AUS-12000BTU 1ton Cooling & Heating Split Wall Mount Air Conditioner/Free Installation",
+                "qty": 13,
+                "image": "",
+                "price": 62000,
+                "title": "Samsonix AUS-12000BTU 1ton Cooling & Heating Split Wall Mount Air Conditioner/Free Installation"
+            },
+            {
+                "id": "Haier 1 Ton Invertor Wall mount Air Conditioner HUS-12K-INV/Free Installation",
+                "qty": 10,
+                "image": "",
+                "price": 90000,
+                "title": "Haier 1 Ton Invertor Wall mount Air Conditioner HUS-12K-INV/Free Installation"
+            },
+            {
+                "id": "TCL 1.5 Ton Non-Inverter Air Conditioner TAC18CHSA / Free Installation",
+                "qty": 8,
+                "image": "",
+                "price": 100490,
+                "title": "TCL 1.5 Ton Non-Inverter Air Conditioner TAC18CHSA / Free Installation"
+            }
+        ],
+        "total": 28672.74,
+        "number": "ORD-69ECDCD046AEC",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977827046297",
+            "address": "667 Market Road",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 25298,
+        "createdAt": "2025-12-29T02:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 50915.22,
+        "number": "ORD-69ECDCD0475A3",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Wong Chi Lok",
+            "email": "wong.chi@email.com",
+            "phone": "+977271341315",
+            "address": "986 Garden Lane",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 44994,
+        "createdAt": "2025-11-11T01:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 67438.16,
+        "number": "ORD-69ECDCD04856F",
+        "status": "Placed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Gita Acharya",
+            "email": "gita.acharya@email.com",
+            "phone": "+977502812727",
+            "address": "103 Market Road",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 59532,
+        "createdAt": "2026-02-02T21:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 23573.14,
+        "number": "ORD-69ECDCD049470",
+        "status": "Placed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Gita Acharya",
+            "email": "gita.acharya@email.com",
+            "phone": "+977372579218",
+            "address": "853 High Street",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 20778,
+        "createdAt": "2026-03-14T04:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "SAMSUNG 8 kg Fully Automatic Top Load Washing Machine Eco Bubble Digital Inverter WA40F08D1CIM",
+                "qty": 8,
+                "image": "",
+                "price": 49990,
+                "title": "SAMSUNG 8 kg Fully Automatic Top Load Washing Machine Eco Bubble Digital Inverter WA40F08D1CIM"
+            },
+            {
+                "id": "Whirlpool Protton NXT 285L 2 Star Frost Free Three-Door Refrigerator",
+                "qty": 3,
+                "image": "",
+                "price": 67400,
+                "title": "Whirlpool Protton NXT 285L 2 Star Frost Free Three-Door Refrigerator"
+            },
+            {
+                "id": "Haier 1 Ton Invertor Wall mount Air Conditioner HUS-12K-INV/Free Installation",
+                "qty": 8,
+                "image": "",
+                "price": 90000,
+                "title": "Haier 1 Ton Invertor Wall mount Air Conditioner HUS-12K-INV/Free Installation"
+            },
+            {
+                "id": "TCL 1.5 Ton Non-Inverter Air Conditioner TAC18CHSA / Free Installation",
+                "qty": 6,
+                "image": "",
+                "price": 100490,
+                "title": "TCL 1.5 Ton Non-Inverter Air Conditioner TAC18CHSA / Free Installation"
+            }
+        ],
+        "total": 31669.87,
+        "number": "ORD-69ECDCD04A4B0",
+        "status": "Shipped",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Cheung Kin Wa",
+            "email": "cheung.kin@email.com",
+            "phone": "+977608835709",
+            "address": "916 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 27899,
+        "createdAt": "2026-04-06T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 161181.57,
+        "number": "ORD-69ECDCD04ADB7",
+        "status": "Shipped",
+        "customer": {
+            "city": "Manchester",
+            "name": "Ngai Ching Ho",
+            "email": "ngai.ching@email.com",
+            "phone": "+977114493833",
+            "address": "542 Market Road",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 142489,
+        "createdAt": "2026-02-02T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 54941.88,
+        "number": "ORD-69ECDCD04CDBA",
+        "status": "Placed",
+        "customer": {
+            "city": "Manchester",
+            "name": "William Wilson",
+            "email": "william.wilson@email.com",
+            "phone": "+977401603471",
+            "address": "868 Park Avenue",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 48576,
+        "createdAt": "2025-11-04T08:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 92739.35,
+        "number": "ORD-69ECDCD04DA27",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Leung Siu Ming",
+            "email": "leung.siu@email.com",
+            "phone": "+977539628885",
+            "address": "498 Main Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 81995,
+        "createdAt": "2026-01-26T08:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 66751.29,
+        "number": "ORD-69ECDCD04E782",
+        "status": "Placed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Ngai Ching Ho",
+            "email": "ngai.ching@email.com",
+            "phone": "+977616027905",
+            "address": "865 High Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 58933,
+        "createdAt": "2026-02-13T22:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 66659.48,
+        "number": "ORD-69ECDCD04F186",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Gita Acharya",
+            "email": "gita.acharya@email.com",
+            "phone": "+977622490940",
+            "address": "898 Garden Lane",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 58796,
+        "createdAt": "2026-02-09T20:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 63422.09,
+        "number": "ORD-69ECDCD04FDEB",
+        "status": "Shipped",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Lam Ka Yan",
+            "email": "lam.ka@email.com",
+            "phone": "+977756160351",
+            "address": "366 High Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 55893,
+        "createdAt": "2026-01-11T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 85694.74,
+        "number": "ORD-69ECDCD051ADF",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Oliver Brown",
+            "email": "oliver.brown@email.com",
+            "phone": "+977136335830",
+            "address": "63 Park Avenue",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 75698,
+        "createdAt": "2025-10-30T07:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 98729.26,
+        "number": "ORD-69ECDCD052E01",
+        "status": "Placed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Emma Johnson",
+            "email": "emma.johnson@email.com",
+            "phone": "+977484409761",
+            "address": "412 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 87202,
+        "createdAt": "2026-02-26T05:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 101054.53,
+        "number": "ORD-69ECDCD0539C6",
+        "status": "Shipped",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Sita Devi",
+            "email": "sita.devi@email.com",
+            "phone": "+977878635403",
+            "address": "531 Garden Lane",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 89181,
+        "createdAt": "2026-03-10T13:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 33288.42,
+        "number": "ORD-69ECDCD0548E2",
+        "status": "Placed",
+        "customer": {
+            "city": "London",
+            "name": "Sophia Davis",
+            "email": "sophia.davis@email.com",
+            "phone": "+977465529220",
+            "address": "256 High Street",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 29334,
+        "createdAt": "2026-01-03T09:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Della 8kg BLDC Inverter Motor Front Load Fully Automatic Washing Machine- DL-FLWM8012IVT",
+                "qty": 20,
+                "image": "",
+                "price": 59990,
+                "title": "Della 8kg BLDC Inverter Motor Front Load Fully Automatic Washing Machine- DL-FLWM8012IVT"
+            },
+            {
+                "id": "Samsonix 8 kg Fully Automatic Front Loading Washing machine SAM-FLWM08BL",
+                "qty": 4,
+                "image": "",
+                "price": 69900,
+                "title": "Samsonix 8 kg Fully Automatic Front Loading Washing machine SAM-FLWM08BL"
+            },
+            {
+                "id": "Whirlpool 200 L 3 Star Direct-Cool Single Door Refrigerator (215 ICEMAGIC PRO PRM 3S, Cool Illusia Steel)",
+                "qty": 6,
+                "image": "",
+                "price": 35200,
+                "title": "Whirlpool 200 L 3 Star Direct-Cool Single Door Refrigerator (215 ICEMAGIC PRO PRM 3S, Cool Illusia Steel)"
+            },
+            {
+                "id": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner",
+                "qty": 3,
+                "image": "",
+                "price": 60000,
+                "title": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner"
+            }
+        ],
+        "total": 36433.42,
+        "number": "ORD-69ECDCD054E11",
+        "status": "Placed",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Harry Taylor",
+            "email": "harry.taylor@email.com",
+            "phone": "+977699314910",
+            "address": "727 Main Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 32134,
+        "createdAt": "2025-12-05T23:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 61036.82,
+        "number": "ORD-69ECDCD0559CB",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Chan Wing Kei",
+            "email": "chan.wing@email.com",
+            "phone": "+977877949208",
+            "address": "732 Garden Lane",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 53814,
+        "createdAt": "2025-11-01T00:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 68437.18,
+        "number": "ORD-69ECDCD0565ED",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Leung Siu Ming",
+            "email": "leung.siu@email.com",
+            "phone": "+977453459674",
+            "address": "975 Garden Lane",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 60386,
+        "createdAt": "2025-11-14T07:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 58722.1,
+        "number": "ORD-69ECDCD058276",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Chan Wing Kei",
+            "email": "chan.wing@email.com",
+            "phone": "+977766398260",
+            "address": "200 High Street",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 51870,
+        "createdAt": "2025-11-19T23:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "DELLA 8 Kg Semi Automatic Washing Machine - DL-SAWM80",
+                "qty": 15,
+                "image": "",
+                "price": 20990,
+                "title": "DELLA 8 Kg Semi Automatic Washing Machine - DL-SAWM80"
+            },
+            {
+                "id": "Whirlpool 200 L 3 Star Icemagic Pro Inverter Glass Door Direct-Cool Single Door Refrigerator (215 IMPRO GD ROY 3S Inv CRYSTAL BLACK, Base Stand with Drawer)",
+                "qty": 14,
+                "image": "",
+                "price": 49800,
+                "title": "Whirlpool 200 L 3 Star Icemagic Pro Inverter Glass Door Direct-Cool Single Door Refrigerator (215 IMPRO GD ROY 3S Inv CRYSTAL BLACK, Base Stand with Drawer)"
+            }
+        ],
+        "total": 14867.87,
+        "number": "ORD-69ECDCD05887F",
+        "status": "Shipped",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Ngai Ching Ho",
+            "email": "ngai.ching@email.com",
+            "phone": "+977213330527",
+            "address": "742 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 12999,
+        "createdAt": "2025-10-28T22:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 37853.91,
+        "number": "ORD-69ECDCD058DE2",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Gita Acharya",
+            "email": "gita.acharya@email.com",
+            "phone": "+977267569994",
+            "address": "500 Garden Lane",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 33407,
+        "createdAt": "2025-11-10T16:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 70467.2,
+        "number": "ORD-69ECDCD0594BE",
+        "status": "Delivered",
+        "customer": {
+            "city": "Manchester",
+            "name": "Emma Johnson",
+            "email": "emma.johnson@email.com",
+            "phone": "+977251684010",
+            "address": "56 Garden Lane",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 62240,
+        "createdAt": "2026-04-09T13:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 36032.87,
+        "number": "ORD-69ECDCD05A5F9",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Oliver Brown",
+            "email": "oliver.brown@email.com",
+            "phone": "+977581412517",
+            "address": "501 Main Street",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 31799,
+        "createdAt": "2025-11-02T01:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 51297.11,
+        "number": "ORD-69ECDCD05AA52",
+        "status": "Shipped",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977432318734",
+            "address": "310 Market Road",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 45147,
+        "createdAt": "2026-03-18T01:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Whirlpool 190 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE SERENA-Z)",
+                "qty": 3,
+                "image": "",
+                "price": 35510,
+                "title": "Whirlpool 190 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE SERENA-Z)"
+            },
+            {
+                "id": "Samsonix  1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin_AUS-12000BTU INV",
+                "qty": 16,
+                "image": "",
+                "price": 70000,
+                "title": "Samsonix  1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin_AUS-12000BTU INV"
+            }
+        ],
+        "total": 60643.89,
+        "number": "ORD-69ECDCD05B0E6",
+        "status": "Delivered",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Harry Taylor",
+            "email": "harry.taylor@email.com",
+            "phone": "+977943502401",
+            "address": "824 Market Road",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 53453,
+        "createdAt": "2026-01-17T15:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 100163.41,
+        "number": "ORD-69ECDCD05B74C",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977949317993",
+            "address": "555 Garden Lane",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 88457,
+        "createdAt": "2026-03-16T17:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 42263.35,
+        "number": "ORD-69ECDCD05BDB8",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Chan Wing Kei",
+            "email": "chan.wing@email.com",
+            "phone": "+977708613865",
+            "address": "392 Park Avenue",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 37195,
+        "createdAt": "2025-11-11T10:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 58829.21,
+        "number": "ORD-69ECDCD05C1C2",
+        "status": "Confirmed",
+        "customer": {
+            "city": "London",
+            "name": "William Wilson",
+            "email": "william.wilson@email.com",
+            "phone": "+977927226781",
+            "address": "112 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 51917,
+        "createdAt": "2025-12-31T16:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 49786.29,
+        "number": "ORD-69ECDCD05CE0C",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Wong Chi Lok",
+            "email": "wong.chi@email.com",
+            "phone": "+977545960665",
+            "address": "686 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 43833,
+        "createdAt": "2026-03-05T18:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 94426.46,
+        "number": "ORD-69ECDCD05D531",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Oliver Brown",
+            "email": "oliver.brown@email.com",
+            "phone": "+977220823589",
+            "address": "177 Main Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 83342,
+        "createdAt": "2026-02-02T04:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 71782.97,
+        "number": "ORD-69ECDCD05DB96",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Manchester",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977829866395",
+            "address": "857 High Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 63469,
+        "createdAt": "2026-02-12T00:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 49823.15,
+        "number": "ORD-69ECDCD05E209",
+        "status": "Shipped",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Sophia Davis",
+            "email": "sophia.davis@email.com",
+            "phone": "+977219504446",
+            "address": "965 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 43955,
+        "createdAt": "2025-11-06T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 19945.57,
+        "number": "ORD-69ECDCD05E7C7",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Wong Chi Lok",
+            "email": "wong.chi@email.com",
+            "phone": "+977122777352",
+            "address": "986 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 17489,
+        "createdAt": "2026-03-03T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 16972.52,
+        "number": "ORD-69ECDCD05EB86",
+        "status": "Placed",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Gita Acharya",
+            "email": "gita.acharya@email.com",
+            "phone": "+977600443107",
+            "address": "523 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 14804,
+        "createdAt": "2026-02-17T10:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 109871.09,
+        "number": "ORD-69ECDCD05EF14",
+        "status": "Shipped",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "William Wilson",
+            "email": "william.wilson@email.com",
+            "phone": "+977539623672",
+            "address": "582 High Street",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 96993,
+        "createdAt": "2026-03-14T19:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 27963.61,
+        "number": "ORD-69ECDCD05F5EC",
+        "status": "Cancelled",
+        "customer": {
+            "city": "London",
+            "name": "Leung Siu Ming",
+            "email": "leung.siu@email.com",
+            "phone": "+977291276228",
+            "address": "633 High Street",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 24497,
+        "createdAt": "2025-11-01T04:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Samsung 253 L, Digital Inverter Frost Free Double Door Refrigerator (RT40H28WNCPIM ,2026 Model)",
+                "qty": 24,
+                "image": "",
+                "price": 63990,
+                "title": "Samsung 253 L, Digital Inverter Frost Free Double Door Refrigerator (RT40H28WNCPIM ,2026 Model)"
+            },
+            {
+                "id": "Whirlpool 200 L 3 Star Direct-Cool Single Door Refrigerator (215 ICEMAGIC PRO PRM 3S, Cool Illusia Steel)",
+                "qty": 7,
+                "image": "",
+                "price": 35200,
+                "title": "Whirlpool 200 L 3 Star Direct-Cool Single Door Refrigerator (215 ICEMAGIC PRO PRM 3S, Cool Illusia Steel)"
+            },
+            {
+                "id": "Whirlpool 440L 1 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 STEEL ONYX(1S)-Y)",
+                "qty": 4,
+                "image": "",
+                "price": 112500,
+                "title": "Whirlpool 440L 1 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 STEEL ONYX(1S)-Y)"
+            }
+        ],
+        "total": 42055.15,
+        "number": "ORD-69ECDCD05FA67",
+        "status": "Shipped",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Isabella Moore",
+            "email": "isabella.moore@email.com",
+            "phone": "+977791014769",
+            "address": "707 Garden Lane",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 36955,
+        "createdAt": "2026-01-22T20:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 44603.46,
+        "number": "ORD-69ECDCD05FE62",
+        "status": "Placed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Oliver Brown",
+            "email": "oliver.brown@email.com",
+            "phone": "+977808495770",
+            "address": "548 Garden Lane",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 39342,
+        "createdAt": "2026-02-04T09:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Godrej 9 Kg Fully Automatic Front Load Washing Machine WFEON RGL 9014 5.0 IDCRM MTBK",
+                "qty": 27,
+                "image": "",
+                "price": 89290,
+                "title": "Godrej 9 Kg Fully Automatic Front Load Washing Machine WFEON RGL 9014 5.0 IDCRM MTBK"
+            },
+            {
+                "id": "DELLa 9.5 Kg Semi Automatic Washing Machine - DL-SAWM95",
+                "qty": 12,
+                "image": "",
+                "price": 25165,
+                "title": "DELLa 9.5 Kg Semi Automatic Washing Machine - DL-SAWM95"
+            },
+            {
+                "id": "Whirlpool 190 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE SERENA-Z)",
+                "qty": 5,
+                "image": "",
+                "price": 35510,
+                "title": "Whirlpool 190 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE SERENA-Z)"
+            },
+            {
+                "id": "TCL 1.5 Ton Non-Inverter Air Conditioner TAC18CHSA / Free Installation",
+                "qty": 8,
+                "image": "",
+                "price": 100490,
+                "title": "TCL 1.5 Ton Non-Inverter Air Conditioner TAC18CHSA / Free Installation"
+            },
+            {
+                "id": "AURA Air Conditioner 1 Ton Non Inverter Split Type AC - AU12NSWAC",
+                "qty": 3,
+                "image": "",
+                "price": 53500,
+                "title": "AURA Air Conditioner 1 Ton Non Inverter Split Type AC - AU12NSWAC"
+            }
+        ],
+        "total": 46872.02,
+        "number": "ORD-69ECDCD0602FC",
+        "status": "Placed",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977695256764",
+            "address": "619 High Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 41354,
+        "createdAt": "2026-03-08T19:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Samsonix 8 kg Fully Automatic Front Loading Washing machine SAM-FLWM08BL",
+                "qty": 4,
+                "image": "",
+                "price": 69900,
+                "title": "Samsonix 8 kg Fully Automatic Front Loading Washing machine SAM-FLWM08BL"
+            },
+            {
+                "id": "Whirlpool 440L 1 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 STEEL ONYX(1S)-Y)",
+                "qty": 4,
+                "image": "",
+                "price": 112500,
+                "title": "Whirlpool 440L 1 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 STEEL ONYX(1S)-Y)"
+            }
+        ],
+        "total": 33778.98,
+        "number": "ORD-69ECDCD060791",
+        "status": "Cancelled",
+        "customer": {
+            "city": "London",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977860946007",
+            "address": "162 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 29846,
+        "createdAt": "2026-03-05T21:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 121863.35,
+        "number": "ORD-69ECDCD060D64",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Binod Pandey",
+            "email": "binod.pandey@email.com",
+            "phone": "+977174724631",
+            "address": "776 Market Road",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 107595,
+        "createdAt": "2025-11-07T20:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 73554.42,
+        "number": "ORD-69ECDCD0612DA",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977343022980",
+            "address": "911 Market Road",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 64834,
+        "createdAt": "2026-02-24T22:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 25006.52,
+        "number": "ORD-69ECDCD0618C7",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Prem Lal Shrestha",
+            "email": "prem.lal@email.com",
+            "phone": "+977351941812",
+            "address": "382 Garden Lane",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 22004,
+        "createdAt": "2025-11-27T22:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 47877.17,
+        "number": "ORD-69ECDCD06232D",
+        "status": "Placed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Lam Ka Yan",
+            "email": "lam.ka@email.com",
+            "phone": "+977229141136",
+            "address": "170 High Street",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 42309,
+        "createdAt": "2026-02-13T06:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Godrej 9 Kg Fully Automatic Front Load Washing Machine WFEON RGL 9014 5.0 IDCRM MTBK",
+                "qty": 27,
+                "image": "",
+                "price": 89290,
+                "title": "Godrej 9 Kg Fully Automatic Front Load Washing Machine WFEON RGL 9014 5.0 IDCRM MTBK"
+            },
+            {
+                "id": "DELLA 8 Kg Semi Automatic Washing Machine - DL-SAWM80",
+                "qty": 15,
+                "image": "",
+                "price": 20990,
+                "title": "DELLA 8 Kg Semi Automatic Washing Machine - DL-SAWM80"
+            },
+            {
+                "id": "Samsonix 10 kg Fully Automatic Front Loading Washing machine SAM-FLWM10BL",
+                "qty": 5,
+                "image": "",
+                "price": 73840,
+                "title": "Samsonix 10 kg Fully Automatic Front Loading Washing machine SAM-FLWM10BL"
+            },
+            {
+                "id": "Whirlpool Icemagic Pro 192L 3 Star Glass Finish Single Door Refrigerator - Crystal Black-Y",
+                "qty": 11,
+                "image": "",
+                "price": 45200,
+                "title": "Whirlpool Icemagic Pro 192L 3 Star Glass Finish Single Door Refrigerator - Crystal Black-Y"
+            },
+            {
+                "id": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner",
+                "qty": 1,
+                "image": "",
+                "price": 60000,
+                "title": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner"
+            }
+        ],
+        "total": 124252.61,
+        "number": "ORD-69ECDCD0627A2",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Harry Taylor",
+            "email": "harry.taylor@email.com",
+            "phone": "+977851422299",
+            "address": "869 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 109897,
+        "createdAt": "2025-11-05T02:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 47505.38,
+        "number": "ORD-69ECDCD063832",
+        "status": "Placed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "James Smith",
+            "email": "james.smith@email.com",
+            "phone": "+977545829523",
+            "address": "534 Garden Lane",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 41926,
+        "createdAt": "2026-01-20T09:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 27213.68,
+        "number": "ORD-69ECDCD063DA9",
+        "status": "Placed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Prem Lal Shrestha",
+            "email": "prem.lal@email.com",
+            "phone": "+977891544689",
+            "address": "477 Main Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 23936,
+        "createdAt": "2026-02-16T20:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 53691.73,
+        "number": "ORD-69ECDCD064117",
+        "status": "Delivered",
+        "customer": {
+            "city": "Pokhara",
+            "name": "William Wilson",
+            "email": "william.wilson@email.com",
+            "phone": "+977423303049",
+            "address": "232 Garden Lane",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 47321,
+        "createdAt": "2026-02-21T10:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 29769.61,
+        "number": "ORD-69ECDCD064648",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Oliver Brown",
+            "email": "oliver.brown@email.com",
+            "phone": "+977995371106",
+            "address": "62 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 26297,
+        "createdAt": "2026-04-07T10:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 82601.09,
+        "number": "ORD-69ECDCD064EB3",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Sita Devi",
+            "email": "sita.devi@email.com",
+            "phone": "+977369602077",
+            "address": "711 Garden Lane",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 72993,
+        "createdAt": "2025-12-27T20:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 33109.24,
+        "number": "ORD-69ECDCD0654C1",
+        "status": "Delivered",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Wong Chi Lok",
+            "email": "wong.chi@email.com",
+            "phone": "+977310359770",
+            "address": "695 Market Road",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 29048,
+        "createdAt": "2026-01-03T09:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Godrej 9 Kg Fully Automatic Front Load Washing Machine WFEON RGL 9014 5.0 IDCRM MTBK",
+                "qty": 26,
+                "image": "",
+                "price": 89290,
+                "title": "Godrej 9 Kg Fully Automatic Front Load Washing Machine WFEON RGL 9014 5.0 IDCRM MTBK"
+            },
+            {
+                "id": "Whirlpool 200 L 3 Star Icemagic Pro Inverter Glass Door Direct-Cool Single Door Refrigerator (215 IMPRO GD ROY 3S Inv CRYSTAL BLACK, Base Stand with Drawer)",
+                "qty": 14,
+                "image": "",
+                "price": 49800,
+                "title": "Whirlpool 200 L 3 Star Icemagic Pro Inverter Glass Door Direct-Cool Single Door Refrigerator (215 IMPRO GD ROY 3S Inv CRYSTAL BLACK, Base Stand with Drawer)"
+            },
+            {
+                "id": "Whirlpool 440L 1 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 STEEL ONYX(1S)-Y)",
+                "qty": 3,
+                "image": "",
+                "price": 112500,
+                "title": "Whirlpool 440L 1 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 STEEL ONYX(1S)-Y)"
+            }
+        ],
+        "total": 93350.02,
+        "number": "ORD-69ECDCD06591C",
+        "status": "Shipped",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Harry Taylor",
+            "email": "harry.taylor@email.com",
+            "phone": "+977230410761",
+            "address": "304 Park Avenue",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 82454,
+        "createdAt": "2025-11-06T13:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Della 8kg BLDC Inverter Motor Front Load Fully Automatic Washing Machine- DL-FLWM8012IVT",
+                "qty": 20,
+                "image": "",
+                "price": 59990,
+                "title": "Della 8kg BLDC Inverter Motor Front Load Fully Automatic Washing Machine- DL-FLWM8012IVT"
+            },
+            {
+                "id": "Whirlpool 8 Kg 5 Star Stainwash Pro Fully Automatic Top Load Washing Machine (Stainwash Pro 8 KG GREY 10YMW with In-Built Heater)",
+                "qty": 8,
+                "image": "",
+                "price": 48100,
+                "title": "Whirlpool 8 Kg 5 Star Stainwash Pro Fully Automatic Top Load Washing Machine (Stainwash Pro 8 KG GREY 10YMW with In-Built Heater)"
+            },
+            {
+                "id": "Videocon 8 Kg Semi Automatic Washing Machine with Glass Door (VWM-8.0GW)",
+                "qty": 4,
+                "image": "",
+                "price": 27400,
+                "title": "Videocon 8 Kg Semi Automatic Washing Machine with Glass Door (VWM-8.0GW)"
+            },
+            {
+                "id": "Whirlpool Icemagic Pro 200L 3 Star Single-Door Refrigerator/215 IMPRO PRM WINE INFINITY -Y",
+                "qty": 19,
+                "image": "",
+                "price": 36550,
+                "title": "Whirlpool Icemagic Pro 200L 3 Star Single-Door Refrigerator/215 IMPRO PRM WINE INFINITY -Y"
+            }
+        ],
+        "total": 112649.34,
+        "number": "ORD-69ECDCD065FAD",
+        "status": "Delivered",
+        "customer": {
+            "city": "Manchester",
+            "name": "Ngai Ching Ho",
+            "email": "ngai.ching@email.com",
+            "phone": "+977157082490",
+            "address": "45 Garden Lane",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 99518,
+        "createdAt": "2026-02-09T15:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 28471.01,
+        "number": "ORD-69ECDCD0664A0",
+        "status": "Placed",
+        "customer": {
+            "city": "London",
+            "name": "Binod Pandey",
+            "email": "binod.pandey@email.com",
+            "phone": "+977477937272",
+            "address": "781 Main Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 24977,
+        "createdAt": "2025-11-06T12:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 82089.2,
+        "number": "ORD-69ECDCD0668E9",
+        "status": "Placed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Prem Lal Shrestha",
+            "email": "prem.lal@email.com",
+            "phone": "+977799196817",
+            "address": "812 High Street",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 72540,
+        "createdAt": "2025-11-30T10:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 48156.35,
+        "number": "ORD-69ECDCD066F86",
+        "status": "Cancelled",
+        "customer": {
+            "city": "London",
+            "name": "Lam Ka Yan",
+            "email": "lam.ka@email.com",
+            "phone": "+977727587623",
+            "address": "350 Market Road",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 42395,
+        "createdAt": "2026-02-10T01:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 62738.08,
+        "number": "ORD-69ECDCD06737F",
+        "status": "Placed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "James Smith",
+            "email": "james.smith@email.com",
+            "phone": "+977491855681",
+            "address": "423 Market Road",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 55416,
+        "createdAt": "2025-11-27T16:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Samsonix 10 kg Fully Automatic Front Loading Washing machine SAM-FLWM10BL",
+                "qty": 5,
+                "image": "",
+                "price": 73840,
+                "title": "Samsonix 10 kg Fully Automatic Front Loading Washing machine SAM-FLWM10BL"
+            },
+            {
+                "id": "Whirlpool Protton NXT 300L 2 Star Frost Free Three-Door Refrigerator ( PRONXT DF300 3D ROY ATHENA STEEL-Y 22364)",
+                "qty": 9,
+                "image": "",
+                "price": 77650,
+                "title": "Whirlpool Protton NXT 300L 2 Star Frost Free Three-Door Refrigerator ( PRONXT DF300 3D ROY ATHENA STEEL-Y 22364)"
+            },
+            {
+                "id": "Samsonix AUS-12000BTU 1ton Cooling & Heating Split Wall Mount Air Conditioner/Free Installation",
+                "qty": 12,
+                "image": "",
+                "price": 62000,
+                "title": "Samsonix AUS-12000BTU 1ton Cooling & Heating Split Wall Mount Air Conditioner/Free Installation"
+            },
+            {
+                "id": "TCL Elite Series Inverter Air Conditioner_TAC-12CHSAI/XAB1 with WiFi",
+                "qty": 6,
+                "image": "",
+                "price": 90790,
+                "title": "TCL Elite Series Inverter Air Conditioner_TAC-12CHSAI/XAB1 with WiFi"
+            },
+            {
+                "id": "Videocon 1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin",
+                "qty": 5,
+                "image": "",
+                "price": 80000,
+                "title": "Videocon 1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin"
+            }
+        ],
+        "total": 33287.6,
+        "number": "ORD-69ECDCD067D0C",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Isabella Moore",
+            "email": "isabella.moore@email.com",
+            "phone": "+977513401710",
+            "address": "323 High Street",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 29320,
+        "createdAt": "2026-03-01T11:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 60437.62,
+        "number": "ORD-69ECDCD06806F",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Chan Wing Kei",
+            "email": "chan.wing@email.com",
+            "phone": "+977903550966",
+            "address": "212 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 53274,
+        "createdAt": "2025-12-26T00:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Samsung 253 L, Digital Inverter Frost Free Double Door Refrigerator (RT40H28WNCPIM ,2026 Model)",
+                "qty": 24,
+                "image": "",
+                "price": 63990,
+                "title": "Samsung 253 L, Digital Inverter Frost Free Double Door Refrigerator (RT40H28WNCPIM ,2026 Model)"
+            },
+            {
+                "id": "Whirlpool 190L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S WINE SERENA-Z)",
+                "qty": 6,
+                "image": "",
+                "price": 35510,
+                "title": "Whirlpool 190L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S WINE SERENA-Z)"
+            },
+            {
+                "id": "Videocon 1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin",
+                "qty": 5,
+                "image": "",
+                "price": 80000,
+                "title": "Videocon 1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin"
+            }
+        ],
+        "total": 19105.48,
+        "number": "ORD-69ECDCD06859A",
+        "status": "Delivered",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Ngai Ching Ho",
+            "email": "ngai.ching@email.com",
+            "phone": "+977643362239",
+            "address": "341 Market Road",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 16796,
+        "createdAt": "2025-11-20T05:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Samsonix 10 kg Fully Automatic Front Loading Washing machine SAM-FLWM10BL",
+                "qty": 5,
+                "image": "",
+                "price": 73840,
+                "title": "Samsonix 10 kg Fully Automatic Front Loading Washing machine SAM-FLWM10BL"
+            },
+            {
+                "id": "Whirlpool Icemagic Pro 192L 3 Star Glass Finish Single Door Refrigerator - Crystal Black-Y",
+                "qty": 11,
+                "image": "",
+                "price": 45200,
+                "title": "Whirlpool Icemagic Pro 192L 3 Star Glass Finish Single Door Refrigerator - Crystal Black-Y"
+            },
+            {
+                "id": "Whirlpool Protton NXT 300L 2 Star Frost Free Three-Door Refrigerator ( PRONXT DF300 3D ROY ATHENA STEEL-Y 22364)",
+                "qty": 7,
+                "image": "",
+                "price": 77650,
+                "title": "Whirlpool Protton NXT 300L 2 Star Frost Free Three-Door Refrigerator ( PRONXT DF300 3D ROY ATHENA STEEL-Y 22364)"
+            },
+            {
+                "id": "TCL Elite Series Inverter Air Conditioner_TAC-12CHSAI/XAB1 with WiFi",
+                "qty": 6,
+                "image": "",
+                "price": 90790,
+                "title": "TCL Elite Series Inverter Air Conditioner_TAC-12CHSAI/XAB1 with WiFi"
+            },
+            {
+                "id": "AURA Air Conditioner 1 Ton Non Inverter Split Type AC - AU12NSWAC",
+                "qty": 3,
+                "image": "",
+                "price": 53500,
+                "title": "AURA Air Conditioner 1 Ton Non Inverter Split Type AC - AU12NSWAC"
+            }
+        ],
+        "total": 34306.14,
+        "number": "ORD-69ECDCD0688D2",
+        "status": "Delivered",
+        "customer": {
+            "city": "London",
+            "name": "Cheung Kin Wa",
+            "email": "cheung.kin@email.com",
+            "phone": "+977253701281",
+            "address": "852 High Street",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 30178,
+        "createdAt": "2026-03-06T00:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Whirlpool 8 Kg 5 Star Stainwash Pro Fully Automatic Top Load Washing Machine (Stainwash Pro 8 KG GREY 10YMW with In-Built Heater)",
+                "qty": 6,
+                "image": "",
+                "price": 48100,
+                "title": "Whirlpool 8 Kg 5 Star Stainwash Pro Fully Automatic Top Load Washing Machine (Stainwash Pro 8 KG GREY 10YMW with In-Built Heater)"
+            },
+            {
+                "id": "Whirlpool 7 KG 5 Star, Supersoak Technology Semi Automatic Top Load Washing Machine (ACE 7.0 SUPREME PRO (CORAL RED))",
+                "qty": 6,
+                "image": "",
+                "price": 26700,
+                "title": "Whirlpool 7 KG 5 Star, Supersoak Technology Semi Automatic Top Load Washing Machine (ACE 7.0 SUPREME PRO (CORAL RED))"
+            },
+            {
+                "id": "Samsonix 8 kg Fully Automatic Front Loading Washing machine SAM-FLWM08BL",
+                "qty": 2,
+                "image": "",
+                "price": 69900,
+                "title": "Samsonix 8 kg Fully Automatic Front Loading Washing machine SAM-FLWM08BL"
+            },
+            {
+                "id": "Videocon 1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin",
+                "qty": 4,
+                "image": "",
+                "price": 80000,
+                "title": "Videocon 1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin"
+            },
+            {
+                "id": "Videocon 1.5 Ton Air Conditioner Non Inverter Cooling + Heating",
+                "qty": 4,
+                "image": "",
+                "price": 85000,
+                "title": "Videocon 1.5 Ton Air Conditioner Non Inverter Cooling + Heating"
+            }
+        ],
+        "total": 93374.22,
+        "number": "ORD-69ECDCD068C48",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Harry Taylor",
+            "email": "harry.taylor@email.com",
+            "phone": "+977340503790",
+            "address": "771 High Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 82494,
+        "createdAt": "2025-11-12T12:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 75441.59,
+        "number": "ORD-69ECDCD069284",
+        "status": "Shipped",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Lam Ka Yan",
+            "email": "lam.ka@email.com",
+            "phone": "+977676352464",
+            "address": "695 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 66643,
+        "createdAt": "2026-02-01T16:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 84221.93,
+        "number": "ORD-69ECDCD0698CC",
+        "status": "Shipped",
+        "customer": {
+            "city": "Manchester",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977523903561",
+            "address": "14 Market Road",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 74361,
+        "createdAt": "2026-02-09T19:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 15035.14,
+        "number": "ORD-69ECDCD06A2B6",
+        "status": "Placed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977540668487",
+            "address": "606 Main Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 13178,
+        "createdAt": "2025-11-01T12:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 38440.15,
+        "number": "ORD-69ECDCD06AB80",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "James Smith",
+            "email": "james.smith@email.com",
+            "phone": "+977547849548",
+            "address": "971 Market Road",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 33955,
+        "createdAt": "2026-02-23T08:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 57666.71,
+        "number": "ORD-69ECDCD06AECF",
+        "status": "Confirmed",
+        "customer": {
+            "city": "London",
+            "name": "James Smith",
+            "email": "james.smith@email.com",
+            "phone": "+977827092485",
+            "address": "620 Garden Lane",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 50967,
+        "createdAt": "2025-11-12T21:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 59639.01,
+        "number": "ORD-69ECDCD06B1DD",
+        "status": "Confirmed",
+        "customer": {
+            "city": "London",
+            "name": "William Wilson",
+            "email": "william.wilson@email.com",
+            "phone": "+977764580756",
+            "address": "610 Main Street",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 52577,
+        "createdAt": "2026-02-05T05:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 41661.25,
+        "number": "ORD-69ECDCD06B6BC",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Chan Wing Kei",
+            "email": "chan.wing@email.com",
+            "phone": "+977647305814",
+            "address": "948 Main Street",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 36725,
+        "createdAt": "2025-11-15T03:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 84815.94,
+        "number": "ORD-69ECDCD06BC9C",
+        "status": "Placed",
+        "customer": {
+            "city": "Manchester",
+            "name": "Gita Acharya",
+            "email": "gita.acharya@email.com",
+            "phone": "+977737873288",
+            "address": "631 Park Avenue",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 74838,
+        "createdAt": "2026-01-29T17:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 55928.11,
+        "number": "ORD-69ECDCD06C1B6",
+        "status": "Shipped",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Oliver Brown",
+            "email": "oliver.brown@email.com",
+            "phone": "+977961425909",
+            "address": "201 Market Road",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 49447,
+        "createdAt": "2026-01-03T23:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 73017.69,
+        "number": "ORD-69ECDCD06C6F1",
+        "status": "Shipped",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Binod Pandey",
+            "email": "binod.pandey@email.com",
+            "phone": "+977110363077",
+            "address": "68 Park Avenue",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 64413,
+        "createdAt": "2026-03-08T22:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 27361.61,
+        "number": "ORD-69ECDCD06CCDE",
+        "status": "Placed",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Lam Ka Yan",
+            "email": "lam.ka@email.com",
+            "phone": "+977939278975",
+            "address": "167 Garden Lane",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 23997,
+        "createdAt": "2026-02-28T02:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 61270.75,
+        "number": "ORD-69ECDCD06D0F5",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Lam Ka Yan",
+            "email": "lam.ka@email.com",
+            "phone": "+977606345662",
+            "address": "906 High Street",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 54175,
+        "createdAt": "2025-12-31T04:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Della 8kg BLDC Inverter Motor Front Load Fully Automatic Washing Machine- DL-FLWM8012IVT",
+                "qty": 20,
+                "image": "",
+                "price": 59990,
+                "title": "Della 8kg BLDC Inverter Motor Front Load Fully Automatic Washing Machine- DL-FLWM8012IVT"
+            },
+            {
+                "id": "DELLA 8 Kg Semi Automatic Washing Machine - DL-SAWM80",
+                "qty": 15,
+                "image": "",
+                "price": 20990,
+                "title": "DELLA 8 Kg Semi Automatic Washing Machine - DL-SAWM80"
+            },
+            {
+                "id": "SAMSUNG 8 kg Fully Automatic Top Load Washing Machine Eco Bubble Digital Inverter WA40F08D1CIM",
+                "qty": 10,
+                "image": "",
+                "price": 49990,
+                "title": "SAMSUNG 8 kg Fully Automatic Top Load Washing Machine Eco Bubble Digital Inverter WA40F08D1CIM"
+            },
+            {
+                "id": "Whirlpool 8 Kg 5 Star Stainwash Pro Fully Automatic Top Load Washing Machine (Stainwash Pro 8 KG GREY 10YMW with In-Built Heater)",
+                "qty": 8,
+                "image": "",
+                "price": 48100,
+                "title": "Whirlpool 8 Kg 5 Star Stainwash Pro Fully Automatic Top Load Washing Machine (Stainwash Pro 8 KG GREY 10YMW with In-Built Heater)"
+            },
+            {
+                "id": "Whirlpool 200 L 3 Star Icemagic Pro Inverter Glass Door Direct-Cool Single Door Refrigerator (215 IMPRO GD ROY 3S Inv CRYSTAL BLACK, Base Stand with Drawer)",
+                "qty": 14,
+                "image": "",
+                "price": 49800,
+                "title": "Whirlpool 200 L 3 Star Icemagic Pro Inverter Glass Door Direct-Cool Single Door Refrigerator (215 IMPRO GD ROY 3S Inv CRYSTAL BLACK, Base Stand with Drawer)"
+            },
+            {
+                "id": "Samsonix  1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin_AUS-12000BTU INV",
+                "qty": 17,
+                "image": "",
+                "price": 70000,
+                "title": "Samsonix  1Ton DC Inverter Air Conditioner Cooling + Heating Blue Fin_AUS-12000BTU INV"
+            },
+            {
+                "id": "Haier 1 Ton Invertor Wall mount Air Conditioner HUS-12K-INV/Free Installation",
+                "qty": 10,
+                "image": "",
+                "price": 90000,
+                "title": "Haier 1 Ton Invertor Wall mount Air Conditioner HUS-12K-INV/Free Installation"
+            },
+            {
+                "id": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner",
+                "qty": 3,
+                "image": "",
+                "price": 60000,
+                "title": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner"
+            }
+        ],
+        "total": 76188.09,
+        "number": "ORD-69ECDCD06DB08",
+        "status": "Delivered",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977437084177",
+            "address": "474 Park Avenue",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 67193,
+        "createdAt": "2025-12-15T15:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 50050.81,
+        "number": "ORD-69ECDCD06E027",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Raj Kumar Sharma",
+            "email": "raj.kumar@email.com",
+            "phone": "+977686631812",
+            "address": "305 Park Avenue",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 44037,
+        "createdAt": "2025-12-22T05:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Whirlpool 190 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE SERENA-Z)",
+                "qty": 5,
+                "image": "",
+                "price": 35510,
+                "title": "Whirlpool 190 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE SERENA-Z)"
+            }
+        ],
+        "total": 120546.56,
+        "number": "ORD-69ECDCD06E714",
+        "status": "Placed",
+        "customer": {
+            "city": "Kowloon",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977948187216",
+            "address": "493 Park Avenue",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 106612,
+        "createdAt": "2026-02-06T05:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Videocon 8 Kg Semi Automatic Washing Machine with Glass Door (VWM-8.0GW)",
+                "qty": 4,
+                "image": "",
+                "price": 27400,
+                "title": "Videocon 8 Kg Semi Automatic Washing Machine with Glass Door (VWM-8.0GW)"
+            },
+            {
+                "id": "Whirlpool Icemagic Pro 200L 3 Star Single-Door Refrigerator/215 IMPRO PRM WINE INFINITY -Y",
+                "qty": 19,
+                "image": "",
+                "price": 36550,
+                "title": "Whirlpool Icemagic Pro 200L 3 Star Single-Door Refrigerator/215 IMPRO PRM WINE INFINITY -Y"
+            },
+            {
+                "id": "Whirlpool 200 L 3 Star Direct-Cool Single Door Refrigerator (215 ICEMAGIC PRO PRM 3S, Cool Illusia Steel)",
+                "qty": 7,
+                "image": "",
+                "price": 35200,
+                "title": "Whirlpool 200 L 3 Star Direct-Cool Single Door Refrigerator (215 ICEMAGIC PRO PRM 3S, Cool Illusia Steel)"
+            },
+            {
+                "id": "Whirlpool Protton NXT 285L 2 Star Frost Free Three-Door Refrigerator",
+                "qty": 3,
+                "image": "",
+                "price": 67400,
+                "title": "Whirlpool Protton NXT 285L 2 Star Frost Free Three-Door Refrigerator"
+            },
+            {
+                "id": "Samsonix AUS-12000BTU 1ton Cooling & Heating Split Wall Mount Air Conditioner/Free Installation",
+                "qty": 13,
+                "image": "",
+                "price": 62000,
+                "title": "Samsonix AUS-12000BTU 1ton Cooling & Heating Split Wall Mount Air Conditioner/Free Installation"
+            },
+            {
+                "id": "Videocon 1.5 Ton Air Conditioner Non Inverter Cooling + Heating",
+                "qty": 4,
+                "image": "",
+                "price": 85000,
+                "title": "Videocon 1.5 Ton Air Conditioner Non Inverter Cooling + Heating"
+            },
+            {
+                "id": "AURA Air Conditioner 1 Ton Non Inverter Split Type AC - AU12NSWAC",
+                "qty": 3,
+                "image": "",
+                "price": 53500,
+                "title": "AURA Air Conditioner 1 Ton Non Inverter Split Type AC - AU12NSWAC"
+            }
+        ],
+        "total": 19199.61,
+        "number": "ORD-69ECDCD06ECFF",
+        "status": "Placed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977869185234",
+            "address": "68 Market Road",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 16797,
+        "createdAt": "2026-01-19T05:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 128259.41,
+        "number": "ORD-69ECDCD06F143",
+        "status": "Placed",
+        "customer": {
+            "city": "Pokhara",
+            "name": "Wong Chi Lok",
+            "email": "wong.chi@email.com",
+            "phone": "+977356349061",
+            "address": "150 Garden Lane",
+            "payment": "credit_card"
+        },
+        "discount": 0,
+        "subtotal": 113257,
+        "createdAt": "2026-01-21T12:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "DELLa 9.5 Kg Semi Automatic Washing Machine - DL-SAWM95",
+                "qty": 11,
+                "image": "",
+                "price": 25165,
+                "title": "DELLa 9.5 Kg Semi Automatic Washing Machine - DL-SAWM95"
+            },
+            {
+                "id": "Whirlpool 7 KG 5 Star, Supersoak Technology Semi Automatic Top Load Washing Machine (ACE 7.0 SUPREME PRO (CORAL RED))",
+                "qty": 6,
+                "image": "",
+                "price": 26700,
+                "title": "Whirlpool 7 KG 5 Star, Supersoak Technology Semi Automatic Top Load Washing Machine (ACE 7.0 SUPREME PRO (CORAL RED))"
+            },
+            {
+                "id": "Samsung 253 L, Digital Inverter Frost Free Double Door Refrigerator (RT40H28WNCPIM ,2026 Model)",
+                "qty": 22,
+                "image": "",
+                "price": 63990,
+                "title": "Samsung 253 L, Digital Inverter Frost Free Double Door Refrigerator (RT40H28WNCPIM ,2026 Model)"
+            },
+            {
+                "id": "Whirlpool Icemagic Pro 200L 3 Star Single-Door Refrigerator/215 IMPRO PRM WINE INFINITY -Y",
+                "qty": 17,
+                "image": "",
+                "price": 36550,
+                "title": "Whirlpool Icemagic Pro 200L 3 Star Single-Door Refrigerator/215 IMPRO PRM WINE INFINITY -Y"
+            },
+            {
+                "id": "Whirlpool 190L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S WINE SERENA-Z)",
+                "qty": 4,
+                "image": "",
+                "price": 35510,
+                "title": "Whirlpool 190L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S WINE SERENA-Z)"
+            },
+            {
+                "id": "TCL Elite Series Inverter Air Conditioner_TAC-12CHSAI/XAB1 with WiFi",
+                "qty": 6,
+                "image": "",
+                "price": 90790,
+                "title": "TCL Elite Series Inverter Air Conditioner_TAC-12CHSAI/XAB1 with WiFi"
+            },
+            {
+                "id": "Videocon 1.5 Ton Air Conditioner Non Inverter Cooling + Heating",
+                "qty": 3,
+                "image": "",
+                "price": 85000,
+                "title": "Videocon 1.5 Ton Air Conditioner Non Inverter Cooling + Heating"
+            }
+        ],
+        "total": 96229.68,
+        "number": "ORD-69ECDCD06F66F",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Hong Kong",
+            "name": "Cheung Kin Wa",
+            "email": "cheung.kin@email.com",
+            "phone": "+977294134532",
+            "address": "396 Park Avenue",
+            "payment": "paypal"
+        },
+        "discount": 0,
+        "subtotal": 84936,
+        "createdAt": "2025-11-13T14:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "SAMSUNG 8 kg Fully Automatic Top Load Washing Machine Eco Bubble Digital Inverter WA40F08D1CIM",
+                "qty": 10,
+                "image": "",
+                "price": 49990,
+                "title": "SAMSUNG 8 kg Fully Automatic Top Load Washing Machine Eco Bubble Digital Inverter WA40F08D1CIM"
+            },
+            {
+                "id": "Whirlpool Icemagic Pro 192L 3 Star Glass Finish Single Door Refrigerator - Crystal Black-Y",
+                "qty": 11,
+                "image": "",
+                "price": 45200,
+                "title": "Whirlpool Icemagic Pro 192L 3 Star Glass Finish Single Door Refrigerator - Crystal Black-Y"
+            },
+            {
+                "id": "Whirlpool Protton NXT 300L 2 Star Frost Free Three-Door Refrigerator ( PRONXT DF300 3D ROY ATHENA STEEL-Y 22364)",
+                "qty": 9,
+                "image": "",
+                "price": 77650,
+                "title": "Whirlpool Protton NXT 300L 2 Star Frost Free Three-Door Refrigerator ( PRONXT DF300 3D ROY ATHENA STEEL-Y 22364)"
+            }
+        ],
+        "total": 39359.82,
+        "number": "ORD-69ECDCD06FD39",
+        "status": "Delivered",
+        "customer": {
+            "city": "Manchester",
+            "name": "Ramesh Bhatta",
+            "email": "ramesh.bhatta@email.com",
+            "phone": "+977589376838",
+            "address": "975 Garden Lane",
+            "payment": "cash_on_delivery"
+        },
+        "discount": 0,
+        "subtotal": 34714,
+        "createdAt": "2026-03-15T15:25:04+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 140000,
+        "number": "ORD-69F858FEB4407",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 140000,
+        "createdAt": "2026-05-04T08:29:50+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 10814,
+        "number": "ORD-69F85D2C023FB",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 10814,
+        "createdAt": "2026-05-04T08:47:40+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 8999,
+        "number": "ORD-69F868B640AF5",
+        "status": "Confirmed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 8999,
+        "createdAt": "2026-05-04T09:36:54+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 5415,
+        "number": "ORD-69F868BF98625",
+        "status": "Cancelled",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "admin@sofahouse.local",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "esewa"
+        },
+        "discount": 0,
+        "subtotal": 5415,
+        "createdAt": "2026-05-04T09:37:03+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17865,
+        "number": "ORD-6A8C0F9F5DE4F",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "esewa_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-08-24T09:32:15+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 23 L Convection Microwave  with Air Fry and Dual Heaters/IFB 23SC3",
+                "qty": 2,
+                "image": "",
+                "price": 25415,
+                "title": "IFB 23 L Convection Microwave  with Air Fry and Dual Heaters/IFB 23SC3"
+            }
+        ],
+        "total": 50930,
+        "number": "ORD-6A8C114DDC205",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "khalti_qr"
+        },
+        "discount": 0,
+        "subtotal": 50830,
+        "createdAt": "2026-08-24T09:39:25+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17865,
+        "number": "ORD-6A8C11EEA6E71",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "phonepay_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-08-24T09:42:06+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner",
+                "qty": 1,
+                "image": "",
+                "price": 52990,
+                "title": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner"
+            }
+        ],
+        "total": 53090,
+        "number": "ORD-6A8C12FD18399",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "phonepay_qr"
+        },
+        "discount": 0,
+        "subtotal": 52990,
+        "createdAt": "2026-08-24T09:46:37+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Videocon 250 Ltr Chest Freezer with Sliding Glass",
+                "qty": 1,
+                "image": "",
+                "price": 39490,
+                "title": "Videocon 250 Ltr Chest Freezer with Sliding Glass"
+            }
+        ],
+        "total": 39590,
+        "number": "ORD-6A8C14099BA02",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 39490,
+        "createdAt": "2026-08-24T09:51:05+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [],
+        "total": 13520,
+        "number": "ORD-6A8C146AEF062",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Test User",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "addr",
+            "payment": "phonepay_qr"
+        },
+        "discount": 0,
+        "subtotal": 13520,
+        "createdAt": "2026-08-24T09:52:42+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Black+Decker 900W 12 Cup 24 Hours Programmable Coffee Maker With 1.5L Glass Carafe And Keep Warm Feature For Drip Coffee And Espresso, Black - Dcm85-B5",
+                "qty": 1,
+                "image": "",
+                "price": 11250,
+                "title": "Black+Decker 900W 12 Cup 24 Hours Programmable Coffee Maker With 1.5L Glass Carafe And Keep Warm Feature For Drip Coffee And Espresso, Black - Dcm85-B5"
+            }
+        ],
+        "total": 11350,
+        "number": "ORD-6A8C1497E29AF",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 11250,
+        "createdAt": "2026-08-24T09:53:27+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Samsung RR20C20C2RH/IM 192 Litres Direct Cool Single Door Refrigerator Scarlet Red",
+                "qty": 1,
+                "image": "",
+                "price": 27190,
+                "title": "Samsung RR20C20C2RH/IM 192 Litres Direct Cool Single Door Refrigerator Scarlet Red"
+            }
+        ],
+        "total": 27290,
+        "number": "ORD-6A8C14D5D9A94",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "phonepay_qr"
+        },
+        "discount": 0,
+        "subtotal": 27190,
+        "createdAt": "2026-08-24T09:54:29+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "SAMSUNG  Frost Free Double Door Refrigerator 253 Ltr RT40H28WNPIM",
+                "qty": 1,
+                "image": "",
+                "price": 48990,
+                "title": "SAMSUNG  Frost Free Double Door Refrigerator 253 Ltr RT40H28WNPIM"
+            }
+        ],
+        "total": 49090,
+        "number": "ORD-6A8C1538DAE61",
+        "status": "Shipped",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "phonepay_qr"
+        },
+        "discount": 0,
+        "subtotal": 48990,
+        "createdAt": "2026-08-24T09:56:08+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner",
+                "qty": 1,
+                "image": "",
+                "price": 52990,
+                "title": "Videocon  KAC-12GHA_N 1ton  Cooling &  Heating Split Wall Mount  Air Conditioner"
+            },
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 70755,
+        "number": "ORD-6A9AAFD1EA68D",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Brian Dhakal",
+            "email": "customer_d34d54ac@sofatwo.test",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 70755,
+        "createdAt": "2026-09-04T11:47:29+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17765,
+        "number": "ORD-YFU0OI",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Guest Tester",
+            "email": "guest-test@example.com",
+            "phone": "9800000000",
+            "address": "Kathmandu",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-09-06T10:01:45+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Jaquar Terra Semi  Digital Vertical 6 liters /TMV-WHT-V006",
+                "qty": 1,
+                "image": "",
+                "price": 17208,
+                "title": "Jaquar Terra Semi  Digital Vertical 6 liters /TMV-WHT-V006"
+            }
+        ],
+        "total": 17208,
+        "number": "ORD-TQHAMK",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "T U",
+            "email": "fast27115@test.com",
+            "phone": "9800000000",
+            "address": "Kathmandu",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 17208,
+        "createdAt": "2026-09-17T06:24:00+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Baltra BWD 126 Spill Water Dispenser",
+                "qty": 2,
+                "image": "",
+                "price": 4275,
+                "title": "Baltra BWD 126 Spill Water Dispenser"
+            }
+        ],
+        "total": 8550,
+        "number": "ORD-HABCLP",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Bashudev Dhakal",
+            "email": "bashudev499@gmail.com",
+            "phone": "9818088175",
+            "address": "Koteshwor, Kathmandu",
+            "payment": "phonepay_qr"
+        },
+        "discount": 0,
+        "subtotal": 8550,
+        "createdAt": "2026-09-17T06:40:46+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Baltra BWD 126 Spill Water Dispenser",
+                "qty": 1,
+                "image": "",
+                "price": 4275,
+                "title": "Baltra BWD 126 Spill Water Dispenser"
+            }
+        ],
+        "total": 4275,
+        "number": "ORD-MJLAUO",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Bashudev Dhakal",
+            "email": "bashudev499@gmail.com",
+            "phone": "9818088175",
+            "address": "Koteshwor, Kathmandu",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 4275,
+        "createdAt": "2026-09-17T06:42:14+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine",
+                "qty": 1,
+                "image": "",
+                "price": 41998,
+                "title": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine"
+            },
+            {
+                "id": "Baltra BWD 126 Spill Water Dispenser",
+                "qty": 1,
+                "image": "",
+                "price": 4275,
+                "title": "Baltra BWD 126 Spill Water Dispenser"
+            }
+        ],
+        "total": 46273,
+        "number": "ORD-ATAISI",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Bashudev Dhakal",
+            "email": "bashudev499@gmail.com",
+            "phone": "9818088175",
+            "address": "Koteshwor, Kathmandu",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 46273,
+        "createdAt": "2026-09-17T07:02:46+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 2,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 35530,
+        "number": "ORD-PR0L4M",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Puskal barali",
+            "email": "baralipuskal@gmail.con",
+            "phone": "9765583996",
+            "address": "Koteswor",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 35530,
+        "createdAt": "2026-09-24T09:17:03+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 2,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 35530,
+        "number": "ORD-RHVWE5",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Puskal barali",
+            "email": "baralipuskal@gmail.con",
+            "phone": "9765583996",
+            "address": "Koteswor",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 35530,
+        "createdAt": "2026-09-24T09:17:32+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine",
+                "qty": 1,
+                "image": "",
+                "price": 39498,
+                "title": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine"
+            },
+            {
+                "id": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine",
+                "qty": 1,
+                "image": "",
+                "price": 41998,
+                "title": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine"
+            },
+            {
+                "id": "Yasuda Vacuum Cleaner 2000W Bag type  | YS-VC43M | 1 Year Full Warranty",
+                "qty": 1,
+                "image": "",
+                "price": 10998,
+                "title": "Yasuda Vacuum Cleaner 2000W Bag type  | YS-VC43M | 1 Year Full Warranty"
+            }
+        ],
+        "total": 92494,
+        "number": "ORD-RGTP60",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Brian Dhakal",
+            "email": "briandhakal968@gmail.com",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 92494,
+        "createdAt": "2026-09-24T09:18:42+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine",
+                "qty": 1,
+                "image": "",
+                "price": 39498,
+                "title": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine"
+            },
+            {
+                "id": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine",
+                "qty": 1,
+                "image": "",
+                "price": 41998,
+                "title": "Dikom TBG70-10DK21-1K 7 kg Front Loading Fully Automatic Washing Machine"
+            },
+            {
+                "id": "Yasuda Vacuum Cleaner 2000W Bag type  | YS-VC43M | 1 Year Full Warranty",
+                "qty": 1,
+                "image": "",
+                "price": 10998,
+                "title": "Yasuda Vacuum Cleaner 2000W Bag type  | YS-VC43M | 1 Year Full Warranty"
+            }
+        ],
+        "total": 92494,
+        "number": "ORD-5KVUPD",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Brian Dhakal",
+            "email": "briandhakal968@gmail.com",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 92494,
+        "createdAt": "2026-09-24T09:18:48+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17765,
+        "number": "ORD-Y3LSI9",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Bashudev Dhakal",
+            "email": "briandhakal968@gmail.com",
+            "phone": "9818088175",
+            "address": "Baneswor",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-09-24T09:31:25+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17765,
+        "number": "ORD-JMTWJ1",
+        "status": "Placed",
+        "customer": {
+            "city": "Kathmandu",
+            "name": "Test User",
+            "email": "test@example.com",
+            "phone": "9800000000",
+            "address": "Test Address 1",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-09-24T09:32:00+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17765,
+        "number": "ORD-AZLLGE",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "X",
+            "email": "x@x.com",
+            "phone": "1",
+            "address": "a",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-09-24T09:33:07+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)",
+                "qty": 1,
+                "image": "",
+                "price": 17765,
+                "title": "IFB 20L Grill Microwave  with 61 Standard Cook Menus (20PG4S, Silver, Multi-Stage Cooking, Steam Clean, Weight Defrost, Child Safety Lock, Micro + Grill Combi-cook)"
+            }
+        ],
+        "total": 17765,
+        "number": "ORD-PCWLYD",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Brian Dhakal",
+            "email": "briandhakal968@gmail.com",
+            "phone": "9818088175",
+            "address": "New Thimi",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 17765,
+        "createdAt": "2026-09-24T09:37:48+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "Baltra BWD 126 Spill Water Dispenser",
+                "qty": 1,
+                "image": "",
+                "price": 4275,
+                "title": "Baltra BWD 126 Spill Water Dispenser"
+            }
+        ],
+        "total": 4275,
+        "number": "ORD-CNRVHI",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Bashudev Dhakal",
+            "email": "briandhakal968@gmail.com",
+            "phone": "9818088175",
+            "address": "Baneswor",
+            "payment": "bank_qr"
+        },
+        "discount": 0,
+        "subtotal": 4275,
+        "createdAt": "2026-09-24T11:12:06+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "l-sofa-creamy-design",
+                "qty": 1,
+                "image": "/images/products/l-sofa-creamy-design-0.webp",
+                "price": 60000,
+                "title": "L Sofa - Creamy Design"
+            }
+        ],
+        "total": 60000,
+        "number": "ORD-6RZIU8",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 60000,
+        "createdAt": "2026-11-25T09:49:56+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "wooden-tv-cabinet-with-storage",
+                "qty": 1,
+                "image": "/images/products/wooden-tv-cabinet-with-storage-0.webp",
+                "price": 65000,
+                "title": "Wooden TV Cabinet with Storage"
+            }
+        ],
+        "total": 65000,
+        "number": "ORD-ZWWFMK",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 65000,
+        "createdAt": "2026-11-25T09:53:08+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "8-seater-round-royal-dining-sets",
+                "qty": 1,
+                "image": "/images/products/8-seater-round-royal-dining-sets-0.webp",
+                "price": 160000,
+                "title": "8 Seater Round Royal Dining Sets"
+            }
+        ],
+        "total": 160000,
+        "number": "ORD-OTHC9U",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 160000,
+        "createdAt": "2026-11-25T09:58:24+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "premium-royal-bed",
+                "qty": 1,
+                "image": "/images/products/premium-royal-bed-0.webp",
+                "price": 90000,
+                "title": "Premium Royal Bed"
+            }
+        ],
+        "total": 90000,
+        "number": "ORD-AQM2FG",
+        "status": "Cancelled",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 90000,
+        "createdAt": "2026-11-25T09:59:36+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "premium-royal-bed",
+                "qty": 1,
+                "image": "/images/products/premium-royal-bed-0.webp",
+                "price": 90000,
+                "title": "Premium Royal Bed"
+            },
+            {
+                "id": "ortho-bonded-foam-mattress",
+                "qty": 1,
+                "image": "/storage/uploads/media/2026/11/ortho-bonded-foam-mattress-0.webp",
+                "price": 0,
+                "title": "Ortho Bonded Foam Mattress"
+            },
+            {
+                "id": "premium-pocket-spring-mattress",
+                "qty": 1,
+                "image": "/storage/uploads/media/2026/11/premium-pocket-spring-mattress-0.webp",
+                "price": 0,
+                "title": "Premium Pocket Spring Mattress"
+            }
+        ],
+        "total": 93000,
+        "number": "ORD-TBQRTJ",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 90000,
+        "createdAt": "2026-11-30T09:12:22+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "premium-pocket-spring-mattress",
+                "qty": 1,
+                "image": "/storage/uploads/media/2026/11/premium-pocket-spring-mattress-0.webp",
+                "price": 0,
+                "title": "Premium Pocket Spring Mattress"
+            }
+        ],
+        "total": 0,
+        "number": "ORD-NVREE8",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 0,
+        "createdAt": "2026-11-30T09:14:55+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "modern-wooden-tv-cabinet-for-55-inch-tv",
+                "qty": 1,
+                "image": "/images/products/modern-wooden-tv-cabinet-for-55-inch-tv-0.webp",
+                "price": 62000,
+                "title": "Modern Wooden TV Cabinet for 55 Inch TV"
+            }
+        ],
+        "total": 62000,
+        "number": "ORD-QBV1AC",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 62000,
+        "createdAt": "2026-11-30T09:15:20+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "modern-wooden-tv-cabinet-for-55-inch-tv",
+                "qty": 1,
+                "image": "/images/products/modern-wooden-tv-cabinet-for-55-inch-tv-0.webp",
+                "price": 62000,
+                "title": "Modern Wooden TV Cabinet for 55 Inch TV"
+            }
+        ],
+        "total": 62000,
+        "number": "ORD-RKK5TF",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "cod"
+        },
+        "discount": 0,
+        "subtotal": 62000,
+        "createdAt": "2026-11-30T09:19:29+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "modern-wooden-tv-cabinet-for-55-inch-tv",
+                "qty": 1,
+                "image": "/images/products/modern-wooden-tv-cabinet-for-55-inch-tv-0.webp",
+                "price": 62000,
+                "title": "Modern Wooden TV Cabinet for 55 Inch TV"
+            }
+        ],
+        "total": 62000,
+        "number": "ORD-UDNA9D",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 62000,
+        "createdAt": "2026-12-09T08:18:46+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "4pcs-premium-sisau-wooden-daraz",
+                "qty": 1,
+                "image": "/images/products/4pcs-premium-sisau-wooden-daraz-0.webp",
+                "price": 85000,
+                "title": "4PCS Premium Sisau Wooden Daraz"
+            },
+            {
+                "id": "modern-wooden-tv-cabinet-for-55-inch-tv",
+                "qty": 1,
+                "image": "/images/products/modern-wooden-tv-cabinet-for-55-inch-tv-0.webp",
+                "price": 62000,
+                "title": "Modern Wooden TV Cabinet for 55 Inch TV"
+            }
+        ],
+        "total": 147000,
+        "number": "ORD-BNEIJO",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 147000,
+        "createdAt": "2026-12-09T08:22:24+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "6-seater-round-wooden-dining-set",
+                "qty": 1,
+                "image": "/images/products/6-seater-round-wooden-dining-set-0.webp",
+                "price": 22000,
+                "title": "6-Seater Round Wooden Dining Set"
+            },
+            {
+                "id": "elegant-wooden-dressing-table-with-mirror-storage",
+                "qty": 2,
+                "image": "/images/products/elegant-wooden-dressing-table-with-mirror-storage-0.webp",
+                "price": 24000,
+                "title": "Elegant Wooden Dressing Table with Mirror & Storage"
+            },
+            {
+                "id": "4pcs-premium-sisau-wooden-daraz",
+                "qty": 1,
+                "image": "/images/products/4pcs-premium-sisau-wooden-daraz-0.webp",
+                "price": 85000,
+                "title": "4PCS Premium Sisau Wooden Daraz"
+            },
+            {
+                "id": "modern-wooden-tv-cabinet-for-55-inch-tv",
+                "qty": 1,
+                "image": "/images/products/modern-wooden-tv-cabinet-for-55-inch-tv-0.webp",
+                "price": 62000,
+                "title": "Modern Wooden TV Cabinet for 55 Inch TV"
+            }
+        ],
+        "total": 217000,
+        "number": "ORD-8HULXM",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 217000,
+        "createdAt": "2026-12-10T06:01:16+00:00",
+        "promoCode": null
+    },
+    {
+        "lines": [
+            {
+                "id": "modern-wooden-tv-cabinet-for-55-inch-tv",
+                "qty": 1,
+                "image": "/images/products/modern-wooden-tv-cabinet-for-55-inch-tv-0.webp",
+                "price": 62000,
+                "title": "Modern Wooden TV Cabinet for 55 Inch TV"
+            }
+        ],
+        "total": 62000,
+        "number": "ORD-OHS8BV",
+        "status": "Placed",
+        "customer": {
+            "city": "",
+            "name": "Ajay Khanal",
+            "email": "khanalajay9848@gmail.com",
+            "phone": "+9779869510304",
+            "address": "Koteshwor",
+            "payment": "bank_transfer"
+        },
+        "discount": 0,
+        "subtotal": 62000,
+        "createdAt": "2026-12-10T06:17:43+00:00",
+        "promoCode": null
+    }
+]
